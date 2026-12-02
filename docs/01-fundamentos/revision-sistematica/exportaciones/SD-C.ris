@@ -1,0 +1,42 @@
+TY  - JOUR
+T1  - Survey on Service Placement, Provisioning, and Composition for Fog-Based IoT Systems
+AU  - Sadatacharapandi, Thiruchadai Pandeeswari
+AU  - S., Padmavathi
+JO  - International Journal of Cloud Applications and Computing
+VL  - 12
+IS  - 1
+PY  - 2022
+DA  - 2022/01/01/
+SN  - 2156-1834
+DO  - https://doi.org/10.4018/IJCAC.305212
+UR  - https://www.sciencedirect.com/science/article/pii/S2156183422000511
+KW  - Fog
+KW  - IoT
+KW  - RESTful services
+KW  - Service Orchestration
+KW  - Service Placement Optimization
+KW  - Service Provisioning
+KW  - Software Defined Networking
+AB  - ABSTRACT
+In the modern IoT era, time and resource critical applications are more prevalent. Though cloud computing enables fast processing of data and producing results, the time and network overhead are huge. Fog based solutions have proved to eliminate this overhead. However, establishing a scalable fog based architecture for IoT applications involves a number of challenges such as guaranteeing QoS, reducing operational costs etc. Hence a viable fog based architecture must involve optimal service placement facilitated by suitable schemes for resource estimation and reservation, QoS monitoring, data interchange and integration. This paper surveys various service placement and optimization approaches proposed in the literature and compares them. This paper also explores various components that are required for composing a viable fog based architecture and presents a representative fog provisioning framework. Relevance of modern technologies and tools such as RESTful architecture, SDN, Kafka, RabbitMQ, Zookeeper in establishing an efficient framework for fog based IoT applications is discussed
+ER  - 
+
+TY  - JOUR
+T1  - Publish–Subscribe approaches for the IoT and the cloud: Functional and performance evaluation of open-source systems
+AU  - Lazidis, Apostolos
+AU  - Tsakos, Konstantinos
+AU  - Petrakis, Euripides G.M.
+JO  - Internet of Things
+VL  - 19
+SP  - 100538
+PY  - 2022
+DA  - 2022/08/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2022.100538
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660522000403
+KW  - Message queue
+KW  - Publish–subscribe
+KW  - Benchmarks
+KW  - Evaluation
+AB  - Publish–Subscribe systems facilitate the communication between services or applications. A typical system comprises the publisher, the subscriber, and the broker but, may also feature message queues, databases, clusters, or federations of brokers, apply message delivery policies, communication protocols, security services, and a streaming API. Not all these features are supported by all systems or, others may be optional. As a result, there is no common ground for the comparison of Publish–Subscribe systems. This paper presents a critical survey and taxonomy of Publish–Subscribe systems, of their design features and technologies. The concepts of message queuing, publish–subscribe systems, and publish–subscribe protocols for the cloud and the IoT are discussed and clarified. The respective evaluation is about seven state-of-the-art open-source systems namely, Apache Kafka, RabbitMQ, Orion-LD, Scorpio, Stellio, Pushpin, and Faye. For the sake of fair comparison, a minimum set of common features is identified in all systems. All systems are evaluated and compared in terms of functionality and performance under real-case scenarios.
+ER  - 

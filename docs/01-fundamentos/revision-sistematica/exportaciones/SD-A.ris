@@ -1,0 +1,1169 @@
+TY  - JOUR
+T1  - Load balancing for integer loads using a modified approach
+AU  - Y.M., Saumya
+AU  - Hegde, S.M.
+JO  - Array
+VL  - 31
+SP  - 101130
+PY  - 2026
+DA  - 2026/09/01/
+SN  - 2590-0056
+DO  - https://doi.org/10.1016/j.array.2026.101130
+UR  - https://www.sciencedirect.com/science/article/pii/S2590005626004534
+KW  - Load balancing algorithm
+KW  - -norm
+KW  - Balancing flow
+KW  - Spanning tree
+AB  - Load balancing plays a crucial role in improving the performance of distributed systems, where uneven task distribution often leads to poor resource utilisation and degraded system throughput. Existing load balancing methods either rely on non-optimal flow constructions or require extensive communication across the network. This paper presents a modified load balancing algorithm that generates a balancing flow entirely in integer arithmetic while lowering the communication cost (the l2-norm of the flow) of the redistribution process. The method constructs a spanning-tree structure using a deterministic Breadth-First Search procedure and assigns loads in a strategic order to produce a sparse flow vector with a substantially lower l2-norm compared to existing approaches. Experimental evaluation on benchmark graphs, including the Petersen graph, the cycle graph C6, and the hypercube Q3, demonstrates improved communication efficiency and competitive balancing quality. The proposed approach offers a practical and scalable solution for integer load balancing in distributed and parallel computing environments.
+ER  - 
+
+TY  - JOUR
+T1  - Optimized provisioning technique of future services with different QoS requirements in multi-access edge computing
+AU  - Ssemakula, John Bosco
+AU  - Gorricho, Juan-Luis
+AU  - Kibalya, Godfrey
+AU  - Serrat-Fernandez, Joan
+JO  - Computer Communications
+VL  - 224
+SP  - 42
+EP  - 59
+PY  - 2024
+DA  - 2024/08/01/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2024.05.023
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366424002044
+KW  - Multi-access edge computing (MEC)
+KW  - Microservice composition (MC)
+KW  - ODA
+KW  - MSFs
+KW  - Critical path (CP)
+AB  - With the present trend towards the use of microservices instead of monolithic software, future applications with diverse computational and delay-sensitive requirements, such as virtual reality (VR) or holographic communications (HC), will be redesigned based on loosely coupled microservices due to their more efficient deployment according to available resources. However, it remains a big challenge to provide such services under stringent quality of service (QoS) requirements at minimum time and cost and with an efficient utilization of the network. Presently, multi-access edge computing (MEC) has been proposed as a promising alternative to deploy future microservice-based applications to achieve faster response times while reducing the overall network load. However, network conditions, edge nodes state and service requests are dynamic, increasing the difficulty for the provisioning of services by MECs. In this context, we propose an optimization deployment heuristic (ODA) to obtain sub-optimal deployments in reasonable time, meeting the requirements of some representative future applications under study. In particular, according to latency requirements, there will be delay-tolerant and delay-sensitive applications, playing a major role regarding the alternatives for the deployment onto single or multiple MEC systems. The evaluation analysis shows that our proposal performs significantly better than other benchmark solutions in most of the metrics used for the experiments, especially in minimizing deployment costs in minimal time.
+ER  - 
+
+TY  - JOUR
+T1  - An end-to-end approach for fixing concurrency bugs via SHB-based context extractor
+AU  - Li, Zhuang
+AU  - Yi, Qiuping
+AU  - Xiao, Keyang
+AU  - Ji, Zongcheng
+AU  - Liang, Hongliang
+JO  - Journal of Systems and Software
+VL  - 239
+SP  - 112888
+PY  - 2026
+DA  - 2026/09/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2026.112888
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121226001214
+KW  - Concurrency bugs
+KW  - APR
+KW  - Context extraction
+KW  - LLM
+AB  - With the rise of multi-core processors and distributed systems, concurrent programming has become essential yet challenging, primarily due to the non-deterministic nature of thread execution. Manually addressing concurrency bugs is time-consuming and error-prone. Automated Program Repair techniques provide a promising solution. However, developing an end-to-end concurrency bug repair tool is particularly challenging. Most existing tools rely on the assumption that bug-related information is readily available or that concurrency bug contexts are ideally extracted, which is often impractical in real-world scenarios. This paper introduces ConFixAgent, an LLM-driven agent capable of fixing various types of concurrency bugs in an end-to-end manner, eliminating the need for any prior bug-related information. Specifically, we propose a novel context extraction approach designed for concurrency bug repair, utilizing Static Happens-Before Graphs to identify bug-relevant sections. We implemented ConFixAgent and evaluated it across multiple benchmark sets. Our extensive experiments demonstrate that ConFixAgent significantly outperforms state-of-the-art tools in addressing diverse types of concurrency bugs, with its context extraction method markedly enhancing the accuracy of LLM-generated repair solutions.
+ER  - 
+
+TY  - JOUR
+T1  - Vericom: A Verification and Communication architecture for IoT-based blockchain
+AU  - Dorri, Ali
+AU  - Mishra, Shailesh
+AU  - Jurdak, Raja
+JO  - Ad Hoc Networks
+VL  - 133
+SP  - 102882
+PY  - 2022
+DA  - 2022/08/01/
+SN  - 1570-8705
+DO  - https://doi.org/10.1016/j.adhoc.2022.102882
+UR  - https://www.sciencedirect.com/science/article/pii/S1570870522000749
+KW  - Blockchain
+KW  - Traffic management
+KW  - Scalability
+AB  - Blockchain has received tremendous attention as a secure, distributed, and anonymous framework for the Internet of Things (IoT). As a distributed system, blockchain trades off scalability for distribution, which limits the technology’s adaptation for large scale networks such as IoT. All transactions and blocks must be broadcast and verified by all participants which limits scalability and incurs computational and communication overheads. The existing solutions to scale blockchains have so far led to partial recentralization, limiting the technology’s original appeal. In this paper, we introduce a distributed yet scalable Verification and Communication architecture for blockchain referred to as Vericom. Vericom concurrently achieves high scalability and distribution using hash function outputs to shift blockchains from broadcast to multicast communication. Unlike conventional blockchains where all nodes must verify new transactions/blocks, Vericom uses the hash of IoT traffic to randomly select a set of nodes to verify transactions/blocks which in turn reduces the processing overhead. Vericom incorporates two layers: (i) transmission layer where a randomized multicasting method is introduced along with a backbone network to route traffic, i.e., transactions and blocks, from the source to the destination, and (ii) verification layer where a set of randomly selected nodes are allocated to verify each transaction or block. The performance evaluation shows that Vericom reduces the packet and processing overhead as compared with conventional blockchains. In the worst case, packet overhead in Vericom scales linearly with the number of nodes while the processing overhead remains scale-independent.
+ER  - 
+
+TY  - JOUR
+T1  - Zync: A microservice platform for IoT device management and complex event monitoring
+AU  - Rosa-Bilbao, Jesús
+AU  - González-Álvarez, Roberto
+AU  - Boubeta-Puig, Juan
+JO  - Computers and Electrical Engineering
+VL  - 129
+SP  - 110752
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2025.110752
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790625006950
+KW  - Internet of Things
+KW  - Complex event processing
+KW  - Event-driven architecture
+KW  - Real-time systems
+KW  - Microservices
+KW  - Anomaly detection
+AB  - The Internet of Things (IoT) has triggered a paradigm shift in how digital systems interact with the physical world, enabling real-time data acquisition, monitoring, and control. However, the exponential growth of heterogeneous IoT devices introduces critical challenges in data interoperability, scalability, and real-time event processing. This paper presents Zync, a modular and extensible software platform designed to manage IoT ecosystems and support Complex Event Processing (CEP) in real time. Zync integrates modern development stacks such as Next.js, Supabase, and Esper CEP, offering an end-to-end solution from data ingestion and storage to anomaly detection and alert notification. The platform supports the definition of custom event patterns and thresholds through an intuitive web interface, allowing both technical and semi-technical users to interact with and supervise the system. Architecturally, Zync leverages microservices and RESTful APIs to ensure interoperability and scalability. Experimental validation includes integration testing, performance benchmarking, and stress simulations with concurrent sensor data. Results demonstrate Zync’s ability to detect and notify critical events with low latency, even under high loads. This work positions Zync as a promising approach toward scalable IoT device management and complex event monitoring.
+ER  - 
+
+TY  - JOUR
+T1  - Comparative analysis of rule-based heuristic algorithms for microservice chain placement in fog computing
+AU  - Pakpahan, Michael Stephen Moses
+AU  - Nugroho, Lukito Edi
+AU  - Widyawan, 
+JO  - Results in Engineering
+VL  - 25
+SP  - 104299
+PY  - 2025
+DA  - 2025/03/01/
+SN  - 2590-1230
+DO  - https://doi.org/10.1016/j.rineng.2025.104299
+UR  - https://www.sciencedirect.com/science/article/pii/S2590123025003846
+KW  - Fog computing
+KW  - Microservices
+KW  - Rule-based heuristic
+KW  - Internet of Things (IoT)
+KW  - YAFS simulator
+KW  - Comparative analysis
+AB  - The rapid proliferation of IoT devices has created unprecedented demands for efficient, low-latency data processing in networks. Fog computing emerges as a critical solution by leveraging decentralized computational resources, yet faces fundamental challenges in resource management, particularly in solving the Fog Application Placement Problem (FAPP) efficiently while maintaining performance in dynamic scenarios. While recent works have gravitated toward sophisticated approaches with many dependencies, the often-overlooked rule-based heuristics offer fast, one-shot placement solutions. However, their performance characteristics remain inadequately analyzed, which is crucial given their one-shot nature without gradual improvement capabilities. This research addresses this gap through comprehensive empirical evaluation of rule-based approaches using the YAFS simulator, focusing on examining response time and network usage metrics. Our results demonstrate that rule-based heuristics consistently outperform genetic algorithms (GA) across all tested scenarios, achieving faster execution times while maintaining superior performance metrics. Through systematic analysis of placement patterns, network transmission patterns, and response time components, we provide a complete performance characterization of rule-based methods for FAPP. These findings offer critical insights for implementing lightweight placement solutions in emerging fog deployments. The study establishes a foundation for next-generation fog resource management through the development of dynamic heuristic algorithms, security-based algorithms, energy-aware solutions, and their integration with machine learning techniques for dynamic evaluation.
+ER  - 
+
+TY  - JOUR
+T1  - A scalable transaction management framework for consistent document-oriented NoSQL databases
+AU  - Alflahi, Adam A.E.
+AU  - Mohammed, Mohammed A.Y.
+AU  - Alsammani, Abdallah
+JO  - Information Systems
+VL  - 140
+SP  - 102719
+PY  - 2026
+DA  - 2026/08/01/
+SN  - 0306-4379
+DO  - https://doi.org/10.1016/j.is.2026.102719
+UR  - https://www.sciencedirect.com/science/article/pii/S0306437926000335
+KW  - NoSQL databases
+KW  - Transaction management
+KW  - Data consistency
+KW  - Conflict serializability
+KW  - Concurrency control
+KW  - MongoDB
+KW  - Distributed systems
+KW  - PostgreSQL
+KW  - MySQL
+KW  - Record-oriented databases
+AB  - NoSQL databases are widely used in modern applications due to their scalability and schema flexibility, yet they often rely on eventual consistency models that limit reliable transaction processing. This study proposes a four-stage transaction management framework for document-oriented NoSQL databases, with MongoDB as the reference platform. The framework combines transaction lifecycle management, operation classification, pre-execution conflict detection, and an adaptive locking strategy with timeout-based deadlock prevention. Formal correctness analysis shows that the proposed approach guarantees conflict serializability under defined conditions. Experimental evaluation using the Yahoo Cloud Serving Benchmark (YCSB) workloads A, B, and F with concurrency levels from 1 to 100 clients demonstrates a reduction in transaction abort rates from 8.3% to 4.7%, elimination of observed deadlocks, and a 34.2% decrease in latency variance. Throughput improvements ranging from 6.3% to 18.4% are observed under high concurrency, particularly for read–modify–write workloads. Distributed experiments on clusters of up to 9 nodes confirm scalability, achieving 15.2% higher throughput and 53% lower abort rates than baseline systems. Comparisons with MongoDB’s native transactions, CockroachDB, and TiDB indicate that the proposed framework strikes a good balance between consistency guarantees and performance overhead. To evaluate generality across database paradigms, we additionally apply the framework to two record-oriented open-source relational database management systems, PostgreSQL and MySQL, and present cross-paradigm experiments that compare the effectiveness of concurrency control under identical workloads. Sensitivity analysis identifies optimal parameter settings, including a lock timeout of 100ms, an initial backoff of 10ms, and a maximum backoff of 500ms. These results show that carefully designed consistency mechanisms can significantly improve data integrity in NoSQL systems without undermining scalability, and that the framework’s pre-execution conflict detection provides measurable benefits even for record-oriented systems with mature native concurrency control.
+ER  - 
+
+TY  - JOUR
+T1  - RAGCacheSim: A discrete-event simulator for evaluating caching strategies in Retrieval-Augmented Generation systems
+AU  - Ruparel, Hardik
+AU  - Patel, Tatsat
+JO  - Software Impacts
+VL  - 26
+SP  - 100783
+PY  - 2025
+DA  - 2025/10/01/
+SN  - 2665-9638
+DO  - https://doi.org/10.1016/j.simpa.2025.100783
+UR  - https://www.sciencedirect.com/science/article/pii/S2665963825000430
+KW  - Retrieval-Augmented Generation (RAG)
+KW  - Semantic Caching
+KW  - Distributed systems
+KW  - Bloom filters
+KW  - Cache coordination
+AB  - Retrieval-Augmented Generation (RAG) systems enhance large language models (LLMs) with external knowledge retrieval but incur significant compute and latency costs. In distributed RAG deployments, semantically similar queries routed to different nodes — each with its own cache — can lead to redundant processing. We present RAGCacheSim, a discrete-event simulator for evaluating caching strategies such as Centralized Exact-match Cache (CEC), Independent Semantic Caches (IC), and Distributed Semantic Cache Coordination (DSC). It reports metrics like cache hit rate, average query latency, and coordination overhead. Built using SimPy, FastEmbed, and pybloom_live, it helps researchers optimize distributed RAG architectures.
+ER  - 
+
+TY  - JOUR
+T1  - Optimal data transmission and pathfinding for WSN and decentralized IoT systems using I-GWO and Ex-GWO algorithms
+AU  - Seyyedabbasi, Amir
+AU  - Kiani, Farzad
+AU  - Allahviranloo, Tofigh
+AU  - Fernandez-Gamiz, Unai
+AU  - Noeiaghdam, Samad
+JO  - Alexandria Engineering Journal
+VL  - 63
+SP  - 339
+EP  - 357
+PY  - 2023
+DA  - 2023/01/15/
+SN  - 1110-0168
+DO  - https://doi.org/10.1016/j.aej.2022.08.009
+UR  - https://www.sciencedirect.com/science/article/pii/S1110016822005324
+KW  - WSN
+KW  - DIoT
+KW  - Pathfinding
+KW  - Metaheuristic algorithm
+KW  - Swarm intelligence
+AB  - Efficient resource use is a very important issue in wireless sensor networks and decentralized IoT-based systems. In this context, a smooth pathfinding mechanism can achieve this goal. However, since this problem is a Non-deterministic Polynomial-time (NP-hard) problem type, metaheuristic algorithms can be used. This article proposes two new energy-efficient routing methods based on Incremental Grey Wolf Optimization (I-GWO) and Expanded Grey Wolf Optimization (Ex-GWO) algorithms to find optimal paths. Moreover, in this study, a general architecture has been proposed, making it possible for many different metaheuristic algorithms to work in an adaptive manner as well as these algorithms. In the proposed methods, a new fitness function is defined to determine the next hop based on some parameters such as residual energy, traffic, distance, buffer size and hop size. These parameters are important measurements in subsequent node selections. The main purpose of these methods is to minimize traffic, improve fault tolerance in related systems, and increase reliability and lifetime. The two metaheuristic algorithms mentioned above are used to find the best values ​​for these parameters. The suggested methods find the best path of any length for the path between any source and destination node. In this study, no ready dataset was used, and the established network and system were run in the simulation environment. As a result, the optimal path has been discovered in terms of the minimum cost of the best paths obtained by the proposed methods. These methods can be very useful in decentralized peer-to-peer and distributed systems. The metrics for performance evaluation and comparisons are i) network lifetime, ii) the alive node ratio in the network, iii) the packet delivery ratio and lost data packets, iv) routing overhead, v) throughput, and vi) convergence behavior. According to the results, the proposed methods generally choose the most suitable and efficient ways with minimum cost. These methods are compared with Genetic Algorithm Based Routing (GAR), Artificial Bee Colony Based routing (ABCbased), Multi-Agent Protocol based on Ant Colony Optimization (MAP-ACO), and Wireless Sensor Networks based on Grey Wolf optimizer. (GWO-WSN) algorithms. The simulation results show that the proposed methods outperform the others.
+ER  - 
+
+TY  - JOUR
+T1  - FedSDM: Federated learning based smart decision making module for ECG data in IoT integrated Edge–Fog–Cloud computing environments
+AU  - Rajagopal, Shinu M.
+AU  - M., Supriya
+AU  - Buyya, Rajkumar
+JO  - Internet of Things
+VL  - 22
+SP  - 100784
+PY  - 2023
+DA  - 2023/07/01/
+SN  - 2542-6605
+DO  - https://doi.org/10.1016/j.iot.2023.100784
+UR  - https://www.sciencedirect.com/science/article/pii/S2542660523001075
+KW  - Federated learning
+KW  - Cloud computing
+KW  - Fog computing
+KW  - Edge computing
+KW  - Internet of things
+KW  - Public healthcare
+KW  - Real-time systems
+KW  - Resource management
+AB  - Massive data collection in modern systems has paved the way for data-driven machine learning, a promising technique for creating reliable and robust statistical models. By combining the data into centralized storage to develop a reliable learning model, there are concerns with privacy, ownership, and strict rules. It is self-evident that the samples in the typical machine learning centralized server paradigm have vastly different probability distributions of data supplied by each user. As a result, the typical model needs to be personalized for critical medical applications, and the deployment needs an efficient mechanism that can adapt to varying user inputs. Due to the heterogeneous and dynamic nature of critical medical IoT applications in such Edge/Fog scenarios, the privacy of patients become a crucial problem. Federated Learning, the model trained on diversity helps in addressing these concerns when used. This paper proposes the integration of Federated Learning for distributed Edge–Fog–Cloud architecture in the IoT smart healthcare sector. This paper presents FedSDM, the Federated Learning-based Smart Decision Making framework for the ECG data in microservice-based IoT medical applications. This proposal makes use of the advantages of Edge/Fog computing for real-time critical applications. It deploys the Federated Learning model at the Edge, Fog, and Cloud layers for performance comparison. The parameters considered for performance evaluation are energy consumption, network usage, cost, execution time, and latency. The proposed method shows that Edge-based deployment outperforms Fog and Cloud in terms of energy consumption, network usage, cost, execution time, and latency (i.e.) 0.3%, 2%, 15%, 11%, and 3% when compared with Fog and 1.6%, 31%, 41%, 24 % and 85% against Cloud respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Transactional dynamics in hyperledger fabric: A stochastic modeling and performance evaluation of permissioned blockchains
+AU  - Melo, Carlos
+AU  - Gonçalves, Glauber
+AU  - Silva, Francisco Airton
+AU  - Fé, Iure
+AU  - Moura, Ericksulino
+AU  - Soares, André
+AU  - Choi, Eunmi
+AU  - Min, Dugki
+AU  - Lee, Jae-Woo
+AU  - Nguyen, Tuan Anh
+JO  - ICT Express
+VL  - 11
+IS  - 1
+SP  - 87
+EP  - 92
+PY  - 2025
+DA  - 2025/02/01/
+SN  - 2405-9595
+DO  - https://doi.org/10.1016/j.icte.2024.10.009
+UR  - https://www.sciencedirect.com/science/article/pii/S2405959524001383
+KW  - Blockchain
+KW  - Hyperledger fabric
+KW  - Performance evaluation
+KW  - Stochastic petri nets
+KW  - Throughput
+KW  - Mean response time
+AB  - Blockchain, often integrated with distributed systems and security enhancements, has significant potential in various industries. However, environmental concerns and the efficiency of consortia-controlled permissioned networks remain critical issues. We use a Stochastic Petri Net model to analyze transaction flows in Hyperledger Fabric networks, achieving a 95% confidence interval for response times. This model enables administrators to assess the impact of system changes on resource utilization. Sensitivity analysis reveals major factors influencing response times and throughput. Our case studies demonstrate that block size can alter throughput and response times by up to 200%, underscoring the need for performance optimization with resource efficiency.
+ER  - 
+
+TY  - JOUR
+T1  - Cold start latency mitigation mechanisms in serverless computing: Taxonomy, review, and future directions
+AU  - Ebrahimi, Ana
+AU  - Ghobaei-Arani, Mostafa
+AU  - Saboohi, Hadi
+JO  - Journal of Systems Architecture
+VL  - 151
+SP  - 103115
+PY  - 2024
+DA  - 2024/06/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2024.103115
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762124000523
+KW  - Serverless computing
+KW  - Cold start
+KW  - Function-as-a-Service
+KW  - Performance
+KW  - Benchmarking
+KW  - Latency
+KW  - Survey
+AB  - Today, Function-as-a-Service (FaaS), as an emerging path to implementing serverless computing paradigm, seems quite promising in responding to the growing increase in requests for microservices. However, the serverless computing model also brings new challenges. Although the execution time of the functions is very short in FaaS, the initialization of containers and cold start is time-consuming and leads to a decrease in system performance. Cold start latency reduces the attractiveness of FaaS with the cost it imposes on the system. This is the most serious challenge in the majority of serverless computing platforms. Despite the importance of the subject, to the best of our knowledge, there is no comprehensive systematic review of cold start latency mitigation mechanisms in serverless computing platforms. This study aims to provide a systematic literature review on cold start latency mitigation mechanisms in serverless computing environment. In our proposed taxonomy, the mechanisms are classified into four categories: application-based, checkpoint-based, invocation time prediction-based, and cache-based; then, every category is introduced and reviewed. Finally, we propose open issues and conclude.
+ER  - 
+
+TY  - JOUR
+T1  - Data microservice composition optimization using deep reinforcement learning
+AU  - Malki, Abdelhamid
+AU  - Malki, Mimoun
+AU  - Benslimane, Sidi-Mohamed
+JO  - Future Generation Computer Systems
+VL  - 178
+SP  - 108290
+PY  - 2026
+DA  - 2026/05/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2025.108290
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X25005849
+KW  - Microservice data management
+KW  - Microservice composition
+KW  - Deep reinforcement learning
+KW  - Microservice execution latency
+KW  - Load balancing
+KW  - Gateway memory violation
+AB  - The rise of microservice architectures has revolutionized the design of large-scale, distributed applications by enabling modular, loosely coupled services. However, composing data-intensive queries across multiple microservices introduces significant challenges, particularly regarding execution latency, memory usage, and load balancing. API Composition Pattern and existing approaches often rely on static orchestration and overlook critical runtime dynamics such as instance heterogeneity and memory constraints at the gateway. This paper introduces DQL-Comp, a deep reinforcement learning framework that dynamically generates optimized execution composition plans for data microservice queries. DQL-Comp formulates microservice composition as a sequential decision-making problem and integrates graph neural networks, attention mechanisms, and Deep Q-Learning to jointly optimize microservice instance selection, execution ordering, and join strategy. Through a real-world benchmark, including a microservice application built on the IMDB dataset, our approach demonstrates superior performance in reducing latency, balancing load, and minimizing memory violations, significantly outperforming heuristic and learning-based baselines.
+ER  - 
+
+TY  - JOUR
+T1  - Broker-less middleware for WSAN performance evaluation
+AU  - Gaamel, Awadh
+AU  - Sheltami, Tarek
+AU  - Al-Roubaiey, Anas
+AU  - Shakshuki, Elhadi
+JO  - Future Generation Computer Systems
+VL  - 110
+SP  - 372
+EP  - 381
+PY  - 2020
+DA  - 2020/09/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2018.04.068
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X1732900X
+KW  - Wireless Sensor Networks
+KW  - Data Distribution Service (DDS)
+KW  - Publish/Subscribe Model
+KW  - TinyDDS
+KW  - DefTDDS
+KW  - BLTDDS
+KW  - HyTDDS
+KW  - TOSSIM
+KW  - E-EATDDS
+AB  - Over the past few years, The cost of electronic devices and sensor networks decreased rapidly enforcing almost all users’ requirements to use those devices. These devices provide low cost processing in wireless sensor networks (WSNs), As well as in wireless sensor and actuator networks (WSANs). The task of data management in WSNs is a vital issue that can be performed with limited resources such as processing, Memory and energy. Data distribution service (DDS) is a prominent standard used in the industry and academia communities to support real-time distributed systems depending on publish/subscribe (pub/sub) model. tinyDDS is a lightweight middleware that is a partial porting of the DDS and implemented over tinyOS code. The original version of tinyDDS is called the default tinyDDS (defTDDS). broker-less tinyDDS (BLTDDS) and hybrid tinyDDS (hyTDDS) are protocols that added several improvements to the defTDDS. The energy aware tinyDDS (EATDDS) protocol is proposed to deal directly with the energy consumption metric. In this paper, We conduct a comparative study between defTDDS, BLTDDS and hyTDDS in terms of throughput, PDR, End-to-end delay and energy consumption. Moreover, We propose a new protocol named an enhanced energy aware tinyDDS (E-EATDDS) that improves the energy consumption of the EATDDS protocol. We use tinyOS simulator in our implementation and evaluation. The results show that E-EATDDS outperforms BLTDDS, hyTDDS and EATDDS in terms of number of packets sent per joule.
+ER  - 
+
+TY  - JOUR
+T1  - A reproducible benchmark harness for comparing workflow orchestration engines: Temporal, Conductor, and Apache Airflow
+AU  - Nagpal, Mohit
+JO  - SoftwareX
+VL  - 35
+SP  - 102998
+PY  - 2026
+DA  - 2026/09/01/
+SN  - 2352-7110
+DO  - https://doi.org/10.1016/j.softx.2026.102998
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711026004899
+KW  - Workflow orchestration
+KW  - Benchmark
+KW  - Temporal
+KW  - Apache Airflow
+KW  - Conductor
+KW  - Reproducibility
+AB  - We present an open-source benchmark harness for workflow orchestration engines under representative distributed-system workloads. It supports Temporal, Conductor OSS, and Apache Airflow through engine-specific adapters sharing a common TypeScript runner, normalized result schema, and seven parameterized workloads spanning low-latency execution, high-throughput fan-out, deep sequential chains, durable waits, retry-heavy execution, timer scheduling, and long-wait/resume continuation. Pinned Docker Compose stacks with PostgreSQL backends provide reproducible infrastructure; fault injection is deterministically seeded, every completed execution is verified against an input-derived expected result (step counts, timers, checksum), and results report attempted and successful throughput separately. The baseline configuration is measured over 10 independent repetitions, validated against an independent cloud environment; we additionally report a systematic Airflow scheduler failure mode and a quantified host-contention effect uncovered in the process.
+ER  - 
+
+TY  - JOUR
+T1  - Performance Evaluation of Docker Container and Virtual Machine
+AU  - Potdar, Amit M
+AU  - D G, Narayan
+AU  - Kengond, Shivaraj
+AU  - Mulla, Mohammed Moin
+JO  - Procedia Computer Science
+VL  - 171
+SP  - 1419
+EP  - 1428
+PY  - 2020
+DA  - 2020/01/01/
+T2  - Third International Conference on Computing and Network Communications (CoCoNet'19)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2020.04.152
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050920311315
+KW  - Virtualization
+KW  - Docker Container
+KW  - Virtual Machine
+KW  - Benchmark tools
+AB  - Server virtualization is a technological innovation broadly used in IT enterprises. Virtualization provides a platform to run different services of operating systems on the cloud. It facilitates to build multiple virtual machines on a single basic physical machine either in the form of hypervisors or containers. To host many microservice applications, the emergent technology has introduced a model which consists of different operations performed by smaller individual deployed services. Thus, the demand for low-overhead virtualization technique is rapidly developing. There are many lightweight virtualization technologies; docker is one among them, which is an open-source platform. This technology allows developers and system admins to build, create, and run applications using docker engine. This paper provides the performance evaluation of Docker containers and virtual machines using standard benchmark tools such as Sysbench, Phoronix, and Apache benchmark, which include CPU performance, Memory throughput, Storage read/write performance, load test, and operation speed measurement.
+ER  - 
+
+TY  - JOUR
+T1  - GraphDelta: A distributed incremental framework for efficient dynamic graph computing in edge intelligence
+AU  - He, Mengsi
+AU  - Fu, Zhongming
+AU  - Xiao, Xiong
+AU  - Wang, Xin
+AU  - Tang, Zhuo
+JO  - Journal of Systems Architecture
+VL  - 176
+SP  - 103834
+PY  - 2026
+DA  - 2026/07/01/
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2026.103834
+UR  - https://www.sciencedirect.com/science/article/pii/S1383762126001529
+KW  - Dynamic graph
+KW  - Iterative graph algorithm
+KW  - Incremental update
+KW  - Edge intelligence
+AB  - As large language models migrate to edge intelligence, efficient processing of underlying dynamic graphs becomes vital for low-latency reasoning and resource-constrained execution. However, existing distributed systems often suffer from redundant computation and varying convergence speeds when handling dynamic graph data. To address these issues, we present GraphDelta, a unified framework that combines inter-batch and intra-batch optimizations. The inter-batch incremental update model reuses historical results and applies a pruning function to reduce the impact of vertex deletions, while the intra-batch incremental execution strategy selectively updates active vertices. Moreover, we design and implement GraphDelta based on GraphX, a widely used platform for distributed graph computing, and conduct experiments using representative benchmarks: PageRank, Connected Components, and SSSP on four different graph datasets. Experiment results indicate that GraphDelta outperforms GraphX with an average speedup of 39.11x when the graph update size is |ΔG|=100k, and exceeds the performance of other incremental graph processing systems with an average speedup of 4.96x when the graph update size is |ΔG|={1%,5%,10%,15%,20%}|G|.
+ER  - 
+
+TY  - JOUR
+T1  - iFogSim2: An extended iFogSim simulator for mobility, clustering, and microservice management in edge and fog computing environments
+AU  - Mahmud, Redowan
+AU  - Pallewatta, Samodha
+AU  - Goudarzi, Mohammad
+AU  - Buyya, Rajkumar
+JO  - Journal of Systems and Software
+VL  - 190
+SP  - 111351
+PY  - 2022
+DA  - 2022/08/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2022.111351
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121222000863
+KW  - Edge/Fog computing
+KW  - Mobility
+KW  - Microservices
+KW  - Clustering
+KW  - Simulation
+KW  - Internet of Things
+AB  - Internet of Things (IoT) has already proven to be the building block for next-generation Cyber–Physical Systems (CPSs). The considerable amount of data generated by the IoT devices needs latency-sensitive processing, which is not feasible by deploying the respective applications in remote Cloud datacentres. Edge/Fog computing, a promising extension of Cloud at the IoT-proximate network, can meet such requirements for smart CPSs. However, the structural and operational differences of Edge/Fog infrastructure resist employing Cloud-based service regulations directly to these environments. As a result, many research works have been recently conducted, focusing on efficient application and resource management in Edge/Fog computing environments. Scalable Edge/Fog infrastructure is a must to validate these policies, which is also challenging to accommodate in the real-world due to high cost and implementation time. Considering simulation as a key to this constraint, various software have been developed that can imitate the physical behavior of Edge/Fog computing environments. Nevertheless, the existing simulators often fail to support advanced service management features because of their monolithic architecture, lack of actual dataset, and limited scope for a periodic update. To overcome these issues, we have developed modular simulation models for service migration, dynamic distributed cluster formation, and microservice orchestration for Edge/Fog computing based on real datasets and extended the basic components of iFogSim, a widely used Edge/Fog computing simulator for their ease of adoption as iFogSim2. The performance of iFogSim2 and its built-in service management policies are evaluated using three use case scenarios and compared with the contemporary simulators and benchmark policies under different settings. Results indicate that our simulator consumes less memory and minimizes simulation time by an average of 28% when compared to other simulators.
+ER  - 
+
+TY  - JOUR
+T1  - DTraComp: Comparing distributed execution traces for understanding intermittent latency sources
+AU  - Ekhlasi, Maryam
+AU  - Daneshgar, Fatemeh Faraji
+AU  - Dagenais, Michel
+AU  - Lamothe, Maxime
+AU  - Ezzati-Jivan, Naser
+AU  - Khouzam, Matthew
+JO  - Journal of Systems and Software
+VL  - 241
+SP  - 112990
+PY  - 2026
+DA  - 2026/11/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2026.112990
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121226002232
+KW  - Performance analysis
+KW  - Performance comparison
+KW  - Software visualization
+KW  - Distributed system
+KW  - Tracing
+KW  - Operating systems
+KW  - Concurrency
+AB  - Microservice architectures significantly enhance software development by offering flexibility in programming languages and deployment infrastructures. They facilitate the isolation of failures within individual services and simplify the process of debugging and fixing issues in independent services. Nonetheless, pinpointing performance degradation becomes a challenging task due to the complex interactions and parallelism among numerous service instances. While end-to-end tracing aids in mapping execution paths across services and identifying latencies, its ability is limited to gathering high-level information, not fully capable of pinpointing the root causes of performance degradation among processes. Additionally, a notable gap in many current performance analysis tools is the absence of a comparison feature, which is crucial for providing developers with a detailed perspective on the performance variations between different sets of requests. This paper introduces DTraComp (Distributed Trace Compare), an open-source framework, compatible with various microservice trace standards, and integrated with Eclipse Trace Compass™11https://projects.eclipse.org/projects/tools.tracecompass.. The demo is available on YouTube22https://www.youtube.com/watch?v=X3CfAlWllDc.. Our framework offers robust visual comparison capability for two groups of requests within distributed systems, which includes nested spans executed in parallel. Furthermore, it provides system kernel details for each thread involved in the execution of each span, allowing it to pinpoint the reasons for performance degradation across distributed systems. We used our proposed framework to analyze five practical use cases. By evaluating the efficiency of our tool, it was determined that the overall time complexity scales linearly O(n) with the trace size, indicating its suitability for deployment in production environments. It is currently used within Ericsson company for performance evaluation purposes.
+ER  - 
+
+TY  - JOUR
+T1  - ALAS: Attention mechanism-based and load-aware active scheduling for server resource optimization in complex scenarios
+AU  - Xia, Sina
+AU  - Yang, Jing
+AU  - Ruan, Xiaoli
+AU  - Gong, Renjie
+AU  - Li, Chengjiang
+AU  - Chen, Yanping
+AU  - Wu, Yuankai
+AU  - Zhang, Wei
+JO  - Displays
+VL  - 93
+SP  - 103438
+PY  - 2026
+DA  - 2026/07/01/
+SN  - 0141-9382
+DO  - https://doi.org/10.1016/j.displa.2026.103438
+UR  - https://www.sciencedirect.com/science/article/pii/S0141938226001010
+KW  - Edge computing
+KW  - Resource optimization scheduling
+KW  - Complex scenarios
+KW  - Load prediction
+KW  - Sample awareness
+AB  - Developing efficient resource scheduling strategies represents a critical challenge in cloud computing and distributed systems, particularly given the increasingly complex and dynamic workload patterns that are characteristic of modern data centers. However, the current approaches predominantly employ reactive scheduling mechanisms that adjust their resources only upon detecting insufficiency or overload conditions, resulting in inherent latency issues and inadequate responsiveness to rapidly evolving load dynamics. To address the fundamental challenges, including scheduling lag, insufficient heterogeneous data processing capabilities, and constraints with respect to modeling both short-term and long-term dependencies, this paper proposes an adaptive load prediction-driven resource optimization framework. Our approach introduces three key innovations. First, we develop a prediction-aware proactive scheduling mechanism that transforms traditional reactive resource management strategies into anticipatory allocation strategies. Second, we design a dual-attention architecture that combines full attention mechanisms with probabilistic attention to effectively capture both short-term load fluctuations and long-term evolutionary patterns, thereby significantly increasing the accuracy of prediction. Third, we propose a sample-aware learning mechanism featuring an asymmetric loss function that categorizes training samples into normal, hard-to-learn, and anomalous classes, implementing differentiated weighting strategies to improve the adaptability of the model across diverse data distributions. Experimental validations conducted on nine benchmark datasets demonstrate that the proposed ALAS strategy achieves significant advantages in terms of resource utilization optimization.
+ER  - 
+
+TY  - JOUR
+T1  - PRI: PCH-based privacy-preserving with reusability and interoperability for enhancing blockchain scalability
+AU  - Li, Yuxian
+AU  - Weng, Jian
+AU  - Wu, Wei
+AU  - Li, Ming
+AU  - Li, Yingjiu
+AU  - Tu, Haoxin
+AU  - Wu, Yongdong
+AU  - Deng, Robert H.
+JO  - Journal of Parallel and Distributed Computing
+VL  - 180
+SP  - 104721
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 0743-7315
+DO  - https://doi.org/10.1016/j.jpdc.2023.104721
+UR  - https://www.sciencedirect.com/science/article/pii/S0743731523000916
+KW  - Blockchain
+KW  - Reusability
+KW  - Scalability
+KW  - Interoperability
+AB  - Blockchain systems, one of the most popular distributed systems, are well-applied in various scenarios, e.g., logistics and finance. However, traditional blockchain systems suffer from scalability issues. To tackle this issue, Payment Channel Hubs (PCHs) are proposed. Recent efforts, such as A2L (SP'21) and Teechain (SOSP'19), enhance the privacy, reusability, and interoperability properties of PCHs. Nevertheless, these solutions have intrinsic limitations: they rely on trusted hardware or suffer from the deposit lock-in problem. Furthermore, the functionalities of some of these solutions are restricted to fixed-amount payments and do not support multi-party participation. These aforementioned problems limit their capabilities to alleviate blockchain scalability issues. In this paper, we propose PRI, a novel PCH solution that simultaneously guarantees transaction Privacy (i.e., relationship unlinkability and value confidentiality), deposit Reusability, and blockchain Interoperability, which can mitigate the aforementioned problems. PRI is constructed by several new building blocks, including (1) an atomic deposit protocol that enforces user and hub to deposit equivalent assets in a shared address for building a fair payment channel; (2) a privacy-preserving deposit certification scheme that leverages the Pointcheval and Sanders signature and non-interactive zero-knowledge proof to resolve the deposit lock-in issue in maintaining payment channels; (3) a range proof which ensures the legality and confidentiality of transaction values. We conduct extensive experimental evaluations of PRI, demonstrating that it improves the state-of-the-art approaches in terms of performance.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient and Secure Fine-Grained Authorization for Fog-Enabled Cyber-Physical Systems: Towards Trust and Autonomy in Digital Sovereignty
+AU  - Routray, Kasturi
+AU  - Bera, Padmalochan
+AU  - Mishra, Sambeet
+JO  - Procedia Computer Science
+VL  - 254
+SP  - 240
+EP  - 249
+PY  - 2025
+DA  - 2025/01/01/
+T2  - International Conference on Digital Sovereignty (ICDS)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2025.02.083
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050925004338
+KW  - Digital Sovereignty
+KW  - Cyber-Physical Systems (CPS)
+KW  - Fog Computing
+KW  - Fine-Grained Access Control
+KW  - Trust
+KW  - Resilience
+KW  - Decentralized Key Management
+KW  - Autonomous Systems Governance
+AB  - Cyber-physical systems (CPS) integrated with cloud platforms are central to real-time data processing and automation, driving advancements in sectors like e-healthcare, autonomous vehicle systems, smart cities, and industrial automation. However, the increasing reliance on centralized cloud infrastructures introduces significant challenges related to data privacy, system integrity, and digital sovereignty. Implementing robust security measures, such as encryption and access control, is crucial to protect sensitive data, maintain system reliability, and assert control over digital assets, aligning with the growing emphasis on trust, autonomy, and data sovereignty in distributed systems. Ciphertext-Policy Attribute-Based Encryption (CP-ABE) is a promising public key encryption technique enabling fine-grained access control while ensuring data confidentiality. However, traditional CP-ABE schemes suffer from high computational overhead and latency, limiting their effectiveness in resource-constrained and real-time CPS settings. To address these limitations, we propose a lightweight, pairing-free CP-ABE cryptosystem utilizing elliptic curve point multiplications for enhanced performance. By offloading complex encryption tasks to fog nodes, our approach reduces latency, decentralizes data management, and enhances digital sovereignty, ensuring compliance with data protection laws and mitigating risks associated with cross-border data transfers. Additionally, the system features multiple fog-based attribute authorities that manage disjoint sets of attributes, ensuring efficient key management and supporting user and attribute revocation without incurring additional overhead. Our decentralized approach strengthens trust, autonomy, and resilience in CPS, making it suitable for dynamic, regulatory-compliant environments. Theoretical analysis and performance evaluations demonstrate the scalability and security of our cryptosystem, offering a robust solution that addresses the challenges of pairing-free CP-ABE and promotes digital sovereignty in CPS environments.
+ER  - 
+
+TY  - JOUR
+T1  - DS-CTAN for Lightweight Facial Expression Recognition in Edge Systems
+AU  - Guo, Liao
+AU  - Zhang, Yaomin
+JO  - International Journal of Distributed Systems and Technologies
+VL  - 17
+IS  - 1
+PY  - 2026
+DA  - 2026/09/10/
+SN  - 1947-3532
+DO  - https://doi.org/10.4018/IJDST.421634
+UR  - https://www.sciencedirect.com/science/article/pii/S1947353226000024
+KW  - Machine Learning
+KW  - Facial Expression Recognition
+KW  - Edge Intelligence
+KW  - Lightweight Models
+KW  - Heterogeneous Systems
+KW  - Distributed AI
+KW  - Real-Time Inference
+AB  - ABSTRACT
+This paper presents DS-CTAN, a lightweight two-stream network for facial expression recognition in edge-based distributed systems. Designed for heterogeneous devices such as mobile phones, Jetson, and Raspberry Pi with TPU, it combines spatial feature extraction with temporal attention to capture dynamic facial movements. Using transfer learning and knowledge distillation, the model achieves high accuracy with low computational cost. Evaluated on multiple public datasets and a self-built cross-domain benchmark, DS-CTAN enables real-time, on-device inference with fast response and low power consumption. By performing inference locally, it reduces latency and data transmission, making it suitable for distributed AI applications like smart environments, human-computer interaction, and edge-driven affective computing. The framework provides a practical solution for deploying efficient vision models in resource-constrained, distributed architectures.
+ER  - 
+
+TY  - JOUR
+T1  - Optimizing Database Access Strategy: A Performance Analysis Comparison of Raw SQL and Prisma ORM
+AU  - Yusmita, Joseph Christian
+AU  - Arya, Ronald
+AU  - Wijaya, Jason Manuel
+AU  - Suryaningrum, Kristien Margi
+AU  - Siswanto, Ricky Reynardo
+JO  - Procedia Computer Science
+VL  - 269
+SP  - 1201
+EP  - 1210
+PY  - 2025
+DA  - 2025/01/01/
+T2  - The 10th International Conference on Computer Science and Computational Intelligence 2025
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2025.09.061
+UR  - https://www.sciencedirect.com/science/article/pii/S187705092502722X
+KW  - Software Engineering
+KW  - Distributed Systems
+KW  - Database Management Systems
+KW  - Object Relational Mapping
+KW  - ORM
+KW  - Composite Index
+KW  - Containerization
+KW  - Software Performance Metrics
+KW  - Docker
+KW  - Prisma ORM
+KW  - NodeJS
+KW  - PostgreSQL
+AB  - This study presents a performance benchmarking analysis comparing two database access strategies: Prisma ORM and optimized raw SQL on PostgreSQL. The evaluation involves eight distinct query patterns executed within containerized environments using a relational dataset comprising more than 15 interrelated tables. Key performance metrics observed include CPU utilization, memory consumption, query execution time, and overall system stability. The experimental results consistently demonstrate that raw SQL significantly outperforms Prisma ORM across all tested metrics. Specifically, raw SQL achieves execution speeds up to five times faster, while using 6 to 9 times less CPU and 2 to 3 times less memory compared to Prisma. These findings highlight the substantial overhead introduced by Object-Relational Mapping (ORM) abstractions such as Prisma, particularly in performance-sensitive environments. By isolating the performance impact of the ORM layer, this study provides critical insights into how abstraction convenience can come at the cost of efficiency. The results highlight the importance of deliberate consideration when selecting database access technologies, particularly for applications that require high throughput and minimal latency. While ORMs offer development speed and maintainability, raw SQL proves to be a superior choice when optimizing for execution performance and system resource utilization. This benchmark serves as a valuable reference for developers, architects, and researchers aiming to strike a balance between productivity and performance in modern software systems.
+ER  - 
+
+TY  - JOUR
+T1  - ObiWan-Microbi: OMERO-based integrated workflow for annotating microbes in the cloud
+AU  - Seiffarth, Johannes
+AU  - Scherr, Tim
+AU  - Wollenhaupt, Bastian
+AU  - Neumann, Oliver
+AU  - Scharr, Hanno
+AU  - Kohlheyer, Dietrich
+AU  - Mikut, Ralf
+AU  - Nöh, Katharina
+JO  - SoftwareX
+VL  - 26
+SP  - 101638
+PY  - 2024
+DA  - 2024/05/01/
+SN  - 2352-7110
+DO  - https://doi.org/10.1016/j.softx.2024.101638
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711024000098
+KW  - Microbial live-cell analysis
+KW  - Cell annotation
+KW  - Segmentation
+KW  - Tracking
+KW  - Microservice architecture
+KW  - OMERO
+AB  - Automated microscopy techniques combined with high-throughput microfluidic cultivation systems provide unique insights into living microorganisms, enabling hundreds of experiments to be performed in parallel. Such setups generate large data sets with rich cellular features that need to be extracted to arrive at quantitative insights. The sheer amount of recorded time-lapse images requires reliable automated processing. While recent advances in deep learning methods have enabled automated processing, these methods rely on large-scale and precisely annotated data sets, often not available for new organisms or custom imaging modalities. To overcome the annotated data bottleneck, particularly in the microbial domain, we present the open-source ObiWan-Microbi platform providing a fast workflow for large-scale annotation of up to hundred thousands of segmentation and tracking annotations in time-lapse imaging data. ObiWan-Microbi focuses on easy-to-use semi-automated annotation in the browser eliminating the need for local installation or accelerator hardware, encourages FAIR data management using OMERO, and provides convenient collaborative cloud deployment to simplify the creation and long-term development of large-scale annotated data sets. The public availability of such benchmark data sets has the potential to improve data-driven methods, increase comparability among them, and is an essential step towards reliable automated image processing in microbial live-cell microscopy.
+ER  - 
+
+TY  - JOUR
+T1  - A Distributed Software Architecture for IoT: Container Orchestration Impact and Evaluation
+AU  - Freire, Gustavo M.
+AU  - Curasma, Herminio Paucar
+AU  - Estrella, Julio Cezar
+JO  - Procedia Computer Science
+VL  - 238
+SP  - 224
+EP  - 231
+PY  - 2024
+DA  - 2024/01/01/
+T2  - The 15th International Conference on Ambient Systems, Networks and Technologies Networks (ANT) / The 7th International Conference on Emerging Data and Industry 4.0 (EDI40), April 23-25, 2024, Hasselt University, Belgium
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2024.06.019
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050924012559
+KW  - Distributed architecture
+KW  - reactive manifesto
+KW  - cloud computing
+KW  - microservices
+KW  - IoT
+AB  - This paper proposes a Distributed Software Architecture (DSA) for Smart Building (SB) based on the Reactive Manifesto (RM) principles. To follow the RM principles, we analyze the usage of different deployment approaches, particularly the impact of using a container orchestrator on the application layer. After running performance tests on the different configurations, the container orchestrator usage led to enhanced distributed processing, lowering the latency, increasing flexibility, enhancing security, and providing cost-effectiveness and scalability. We introduce the implementation of a modern DSA, developed following state-of-the-art cloud patterns and compliant with the RM for the SB context. Furthermore, we have ensured the reproducibility of this implementation by making the initial tests and overall architecture code available in public repositories. The research follows the Design Science Research (DSR) methodology for elaborating each phase until we get the artifact (DSA) and, with this, contribute to the Knowledge Base. The architecture was properly tested, considering the performance as the principal test layer. This solution is tailored for application in domains of the Internet of Things (IoT), focusing on the SB and a case study involving the Laboratory of Distributed Systems and Concurrent Programming (LaSDPC) at São Paulo University. Moreover, its applicability extends to IoT domains like smart home, smart campus, smart city, and health-related applications.
+ER  - 
+
+TY  - JOUR
+T1  - Modernization of enterprise payment infrastructure: A case study on LLM-assisted migration of legacy distributed systems
+AU  - Bhatnagar, Gaurav
+JO  - Array
+VL  - 30
+SP  - 100806
+PY  - 2026
+DA  - 2026/07/01/
+SN  - 2590-0056
+DO  - https://doi.org/10.1016/j.array.2026.100806
+UR  - https://www.sciencedirect.com/science/article/pii/S2590005626001293
+KW  - Large Language Models (LLMs)
+KW  - Software modernization
+KW  - Human-in-the-Loop (HITL)
+KW  - Cloud-native architecture
+KW  - Software engineering case study
+KW  - Technical debt
+AB  - Context
+Modernizing mission-critical financial infrastructure is often impeded by the compounding technical debt and architectural inertia of decade-old frameworks. In high-volume environments, these legacy C# implementations pose significant obstacles to cloud-native scalability and PCI compliance.
+Objectives
+This study explores a resource-efficient modernization strategy that utilizes Large Language Models (LLMs) as strategic “thinking partners.” The research specifically investigates the redesign of intricate session management and deeply coupled dependencies, prioritizing low-risk operational continuity over a volatile system replacement.
+Methods
+Employing an industrial case study methodology following Runeson and Höst guidelines, the research details the transition of a legacy distributed system to a cloud-native architecture (GCP Cloud Run/AdonisJS). The migration was governed by a Human-in-the-Loop (HITL) framework, in which AI-driven proposals were rigorously manually validated and refined using constraints. Performance was evaluated across 10 independent test cycles (N=100), mirroring peak-load production volume.
+Results
+The HITL-governed workflow achieved 50% compression of the development lifecycle (change lead time) compared to traditional benchmarks. Post-migration metrics indicated a successful decoupling of monolithic components, resulting in a 67% normalized reduction in anomalous runtime events and a statistically significant 57% reduction in mean response latency (p < 0.001) during peak-load simulations.
+Conclusion
+This research demonstrates that LLMs can substantially mitigate the fiscal and operational overhead of legacy migration when integrated into a structured HITL framework. This acceleration suggests a fundamental evolution in the Senior Software Engineer's mandate—pivoting from manual implementation toward strategic architectural orchestration and high-fidelity validation.
+ER  - 
+
+TY  - JOUR
+T1  - Three-layer Gateway-Centric Hardening for Course Registration System based on Microservices Architecture
+AU  - Bui, Minh Quan
+AU  - Nguyen Huu, Van Long
+JO  - Procedia Computer Science
+VL  - 282
+SP  - 694
+EP  - 703
+PY  - 2026
+DA  - 2026/01/01/
+T2  - Eighth International Conference on Futuristic Trends in Networks and Computing Technologies
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2026.05.115
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050926014547
+KW  - Microservices Architecture
+KW  - Course Registration
+KW  - Three-layers Gateway-centric
+KW  - Zero-trust Security
+KW  - Behavioral Detection
+AB  - University course registration systems deployed as microservice architectures face critical security risks due to numerous exposed APIs and inter-service communications. These entry points are vulnerable to flooding, credential abuse, or replay attacks, especially during peak enrollment periods. Applying consistent defense strategies at the API gateway before allowing traffic to reach internal services offers a practical control point for enforcing security. However, existing studies have examined gateway policies, zero-trust mechanisms, and anomaly detection independently, without analyzing their combined impact on the API gateway. Moreover, they lack performance evaluations under workloads characterized by high concurrency and strict latency requirements typical of a course registration system. To address these gaps, we propose a three-layer gateway-centric hardening framework where we implement the security policies through mutual TLS, scoped service tokens, and a lightweight behavioral detector for adaptive mitigation. Experiments on a Docker Swarm prototype show that our approach reduces attack success rates by over 75%, keeping them below 20% across major threats, while maintaining p95 latency for user operations under two seconds. These results confrm that our framework enhances resilience and adaptivity without compromising responsiveness, providing a practical and reproducible approach to securing microservice-based registration systems.
+ER  - 
+
+TY  - JOUR
+T1  - Ledinegg instability analysis on direct vapor generation inside solar collectors
+AU  - Lu, Yani
+AU  - Deng, Shuai
+AU  - Nie, Xianhua
+AU  - Zhao, Li
+AU  - Wang, Dahai
+AU  - Zhao, Dongpeng
+AU  - Chen, Lijin
+JO  - Solar Energy
+VL  - 196
+SP  - 530
+EP  - 539
+PY  - 2020
+DA  - 2020/01/15/
+SN  - 0038-092X
+DO  - https://doi.org/10.1016/j.solener.2019.12.060
+UR  - https://www.sciencedirect.com/science/article/pii/S0038092X19312745
+KW  - Flow boiling
+KW  - Flow instability
+KW  - Organic working fluid
+KW  - Pressure drop
+KW  - Possibility of Ledinegg instability
+AB  - Compared with direct steam generation (DSG), direct vapor generation (DVG) system based on organic working fluid has better application potential in low and medium temperature distributed system. However, there is a lack of understanding of the two-phase flow instability that commonly occurs in DVG systems and can cause fatal damage to the system. In this paper, Ledinegg instability is considered as a common flow instability, and its occurrence characteristics and avoidance strategies are presented. First, a theoretical model was established to study Ledinegg instability of organic working fluid. Then, the effects of heat flux q, inlet subcooling Tc, length-to-diameter ratio L/D and fluid properties are analyzed. Particularly, a characteristic parameter RL representing the possibility of Ledinegg instability is proposed for the first time in performance evaluation of Ledinegg instability. The results show that as L/D decreases from 200 to 100, RL reduces from 0.88 to 0.25. As q increases from 10 kW/m2 to 30 kW/m2, RL increases from 0.54 to 1.03. When Tc is less than 3 °C, RL approaches 0 and Ledinegg instability disappears. With the increase of surface tension σ and the latent heat of vaporization r, the decreases of vapor-liquid density ratio ρsv/ρsl and the decreases of vapor-liquid viscosity ratio μsv/μsl, RL increases. The physical equation describing RL of Ledinegg instability is helpful to guide DVG system to reduce or avoid Ledinegg instability in design and operation.
+ER  - 
+
+TY  - JOUR
+T1  - Edge AI-driven neural network predictions for replica sync optimization
+AU  - Xu, Zichen
+AU  - Dong, Yucong
+AU  - Lou, Junsheng
+AU  - Wang, Yangyang
+AU  - Fu, Yan
+JO  - Applied Soft Computing
+VL  - 165
+SP  - 112083
+PY  - 2024
+DA  - 2024/11/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2024.112083
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494624008573
+KW  - Replica synchronization
+KW  - Data consistency
+KW  - Distributed system
+KW  - Edge AI
+AB  - Distributed storage systems deploy data centers across multiple geographical locations to share peak loads and store massive amounts of data. By integrating edge AI technology, these systems elevate edge servers to intelligent edge nodes, deeply analyze user request patterns and data center loads, and intelligently allocate requests, thereby reducing service latency and enhancing overall service quality. However, cross-geographic distribution brings challenges in maintaining data consistency and controlling cross-node communication costs for edge AI. Additionally, a single consistency level struggles to meet diverse requirements, affecting system performance and flexibility. We explore these challenges based on a novel key–value storage system, FlexSync. Firstly, we propose a Writeless-Consistency strategy, combining machine learning to predict replica synchronization requirements, reducing redundant data transmission, and improving synchronization efficiency. Building upon this, we optimize traditional consistency algorithms and leverage Conflict-free Replicated Data Types (CRDTs) to construct a flexible multi-consistency level model, better suited for diverse application scenarios. We deployed a FlexSync cluster on the Alibaba Cloud platform and conducted comprehensive performance evaluations. Experimental results demonstrate that compared to Raft, FlexSync’s strong consistency algorithm improves performance by 1.8X, while compared to Vector Clock-based algorithms, causal consistency algorithm performance enhances by 2.5X. These results validate FlexSync’s efficiency and stability in geographically distributed environments.
+ER  - 
+
+TY  - JOUR
+T1  - Strict Timed Causal Consistency as a Hybrid Consistency Model in the Cloud Environment
+AU  - Nejati Sharif Aldin, Hesam
+AU  - Deldari, Hossein
+AU  - Moattar, Mohammad Hossein
+AU  - Razavi Ghods, Mostafa
+JO  - Future Generation Computer Systems
+VL  - 105
+SP  - 259
+EP  - 274
+PY  - 2020
+DA  - 2020/04/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2019.11.038
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X19321053
+KW  - Replication
+KW  - Session consistency
+KW  - Causal consistency
+KW  - Timed consistency
+KW  - Timed causal consistency
+KW  - Cloud computing
+KW  - Data-centric
+KW  - Client-centric
+AB  - Cloud computing is a model of distributed systems. This system allows users to access virtual resources including the processing power, storage, applications, etc. Storage as a Service (SaaS) is one of the cloud computing services. Cloud storage systems provide this service for the end-users, and deliver data availability and durability as well as global accessibility throughout the Internet. High data availability and scalability are very crucial criteria for the end-users in cloud storage systems. To achieve them, we need replication in these systems. However, the replication brings about asynchronization of data among replicas in different cloud data-centers. It reduces the performance of the cloud storage systems as well. Therefore, replication is one of the crucial challenges in cloud storage systems. These systems need to ensure that the data are synchronized among different replicas by implementing consistency policies. In this paper, we present the Strict Timed Causal Consistency (STCC) as a hybrid consistency model which can be considered as an extension to the cloud computing. This consistency model has two components: client-side, and server-side. At the client-side, this model supports monotonic read, monotonic write, read your write, and write follow read consistencies. At the server-side, it supports the Timed Causal Consistency (TCC) as well. Additionally, it is stronger than the client-centric and is more flexible than the data-centric approaches. In spite of partition tolerance, our proposed method guarantees the consistency and satisfies data availability. Cassandra is a NoSQL database with high scalability and availability. Cassandra comes with multiple consistency levels as a service such as ONE, ALL, QUORUM, etc. We have examined the proposed approach with respect to different consistency levels of Cassandra and Causal Consistency (CC). Yahoo Cloud Serving Benchmark (YCSB) consists of a number of workloads which are used to evaluate our proposed method. We have executed different workloads on the Cassandra clusters and with respect to which we have made a comparison between the performance of our proposed method and the four other different consistency levels in Cassandra. The experimental results based on the comparison between the proposed method and ONE, ALL, QUORUM, as well as the CC consistencies, on a Cassandra cluster with 24 nodes, testify that on average our approach has reduced the stale read rate by 24% on workload-A, and on workload-B by 25%. Also, the system throughput with respect to workload-A has increased by more than 20%. Besides, when we applied our proposed STCC on workload-B the system throughput increased by almost 35%.
+ER  - 
+
+TY  - JOUR
+T1  - LMAT: An adaptive tracing approach based on efficient system behavior analysis using language models
+AU  - Darvishi, Kasra
+AU  - Noferesti, Morteza
+AU  - Sehgal, Yuvraj
+AU  - Ezzati-Jivan, Naser
+JO  - Journal of Systems and Software
+VL  - 238
+SP  - 112890
+PY  - 2026
+DA  - 2026/08/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2026.112890
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121226001238
+KW  - Adaptive tracing
+KW  - Language model
+KW  - Root cause analysis
+KW  - Change detection
+KW  - Trace duration modeling
+KW  - Observability
+KW  - Host-level monitoring
+AB  - We introduce LMAT, a Language Model-based Adaptive Tracing framework designed for host-level observability that provides granular monitoring without excessive overhead. LMAT leverages a multi-task architecture to jointly predict kernel event sequences and classify event durations, thereby capturing both control-flow and temporal dynamics. By continuously comparing live trace data against model predictions, LMAT automatically signals deviations, dynamically adjusting trace granularity only when needed. This approach significantly reduces trace volume, along with associated energy and storage costs, achieving a 70.6% reduction in our experiments. Additionally, LMAT utilizes prediction discrepancies to drive an efficient root-cause classifier, mapping detected anomalies directly to their potential fault sources and providing actionable feedback for operations teams. We evaluate LMAT on two architecturally distinct single-host environments—an Apache2 web-server stack and the Sock Shop containerized microservice benchmark—using kernel traces that include standard workloads, duration-centric noise scenarios, and controlled CPU, disk, memory, and network stress injections. On the Apache workload, LMAT demonstrates up to 97.7% accuracy in anomaly detection and root-cause identification, surpassing state-of-the-art methods relying solely on event sequences. On Sock Shop, the same design remains effective for host-local change detection, while root-cause attribution in the microservice setting remains more challenging. A deployment-oriented overhead study shows that under a stable load, asynchronous LMAT inference introduces no measurable additional tail-latency overhead beyond tracing, while maintaining consistent throughput. Our findings illustrate that LMAT is a practical approach for adaptive tracing in the evaluated single-host environments, improving detection quality while keeping deployment overhead negligible.
+ER  - 
+
+TY  - JOUR
+T1  - Gwydion: Efficient auto-scaling for complex containerized applications in Kubernetes through Reinforcement Learning
+AU  - Santos, José
+AU  - Reppas, Efstratios
+AU  - Wauters, Tim
+AU  - Volckaert, Bruno
+AU  - De Turck, Filip
+JO  - Journal of Network and Computer Applications
+VL  - 234
+SP  - 104067
+PY  - 2025
+DA  - 2025/02/01/
+SN  - 1084-8045
+DO  - https://doi.org/10.1016/j.jnca.2024.104067
+UR  - https://www.sciencedirect.com/science/article/pii/S1084804524002443
+KW  - Auto-scaling
+KW  - Containers
+KW  - Cloud-native
+KW  - Orchestration
+KW  - Reinforcement Learning
+KW  - Kubernetes
+AB  - Containers have reshaped application deployment and life-cycle management in recent cloud platforms. The paradigm shift from large monolithic applications to complex graphs of loosely-coupled microservices aims to increase deployment flexibility and operational efficiency. However, efficient allocation and scaling of microservice applications is challenging due to their intricate inter-dependencies. Existing works do not consider microservice dependencies, which could lead to the application’s performance degradation when service demand increases. As dependencies increase, communication between microservices becomes more complex and frequent, leading to slower response times and higher resource consumption, especially during high demand. In addition, performance issues in one microservice can also trigger a ripple effect across dependent services, exacerbating the performance degradation across the entire application. This paper studies the impact of microservice inter-dependencies in auto-scaling by proposing Gwydion, a novel framework that enables different auto-scaling goals through Reinforcement Learning (RL) algorithms. Gwydion has been developed based on the OpenAI Gym library and customized for the popular Kubernetes (K8s) platform to bridge the gap between RL and auto-scaling research by training RL algorithms on real cloud environments for two opposing reward strategies: cost-aware and latency-aware. Gwydion focuses on improving resource usage and reducing the application’s response time by considering microservice inter-dependencies when scaling horizontally. Experiments with microservice benchmark applications, such as Redis Cluster (RC) and Online Boutique (OB), show that RL agents can reduce deployment costs and the application’s response time compared to default scaling mechanisms, achieving up to 50% lower latency while avoiding performance degradation. For RC, cost-aware algorithms can reduce the number of deployed pods (2 to 4), resulting in slightly higher latency (300μs to 6 ms) but lower resource consumption. For OB, all RL algorithms exhibit a notable response time improvement by considering all microservices in the observation space, enabling the sequential triggering of actions across different deployments. This leads to nearly 30% cost savings while maintaining consistently lower latency throughout the experiment. Gwydion aims to advance auto-scaling research in a rapidly evolving dynamic cloud environment.
+ER  - 
+
+TY  - JOUR
+T1  - LLMEmu: A lightweight performance emulator for high-fidelity distributed LLM training
+AU  - Yang, Siyuan
+AU  - Yu, Enda
+AU  - Lu, Pingjing
+AU  - Dong, Dezun
+JO  - Performance Evaluation
+VL  - 170
+SP  - 102526
+PY  - 2025
+DA  - 2025/11/01/
+SN  - 0166-5316
+DO  - https://doi.org/10.1016/j.peva.2025.102526
+UR  - https://www.sciencedirect.com/science/article/pii/S0166531625000604
+KW  - Large language model
+KW  - Distributed training
+KW  - Training performance modeling
+AB  - The prohibitive cost of training trillion-parameter large language models (LLMs) necessitates low-cost emulation tools for distributed system optimization. In modern large-scale clusters, communication often becomes the primary bottleneck to scalability. However, existing emulators, such as vTrain and ASTRA-Sim, overlook dynamic network factors that significantly impact performance at scale, resulting in limited emulation accuracy. This work offers an efficient and reliable tool for training system optimization and parallel strategy exploration, considerably lowering the barrier to large-scale AI research. We present LLMEmu, a distributed training emulator that combines real kernel profiling and actual communication execution. First, computation is profiled through real CUDA kernel traces on GPU nodes to construct an operator-level latency lookup table, enabling GPU-like execution on CPU clusters. Second, inter-node communication is executed using communication library primitives (e.g., AllReduce, Send/Recv), triggered by communication anchors embedded in the execution graph, and implemented using a pluggable communication backend. LLMEmu can seamlessly model hybrid parallelism strategies and supports multiple collective algorithms. Its lightweight design incorporates gradient bucketing with latency reuse to minimize overhead while maintaining extensibility to various network interconnects. The effectiveness of LLMEmu is validated through its performance results, demonstrating an average prediction error of only 2.17% on 24-GPU clusters, which outperforms vTrain by 21.09%, and confirming its scalability in modeling training cost distributions across 128-node CPU emulations under varying network conditions.
+ER  - 
+
+TY  - JOUR
+T1  - A Cloud-Based Distributed System for Story Visualization Using Stable Diffusion
+AU  - Lin, Chuang-Chieh
+AU  - Huang, Yung-Shen
+AU  - Chen, Shih-Yeh
+JO  - Computers, Materials and Continua
+VL  - 86
+IS  - 2
+SP  - 1
+EP  - 19
+PY  - 2025
+DA  - 2025/12/09/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2025.072890
+UR  - https://www.sciencedirect.com/science/article/pii/S154622182501238X
+KW  - Stable diffusion
+KW  - story visualization
+KW  - generative AI
+KW  - distributed computing
+KW  - cloud-based system
+KW  - character consistency
+AB  - With the rapid development of generative artificial intelligence (GenAI), the task of story visualization, which transforms natural language narratives into coherent and consistent image sequences, has attracted growing research attention. However, existing methods still face limitations in balancing multi-frame character consistency and generation efficiency, which restricts their feasibility for large-scale practical applications. To address this issue, this study proposes a modular cloud-based distributed system built on Stable Diffusion. By separating the character generation and story generation processes, and integrating multi-feature control techniques, a caching mechanism, and an asynchronous task queue architecture, the system enhances generation efficiency and scalability. The experimental design includes both automated and human evaluations of character consistency, performance testing, and multi-node simulation. The results show that the proposed system outperforms the baseline model StoryGen in both CLIP-I and human evaluation metrics. In terms of performance, under the experimental environment of this study, dual-node deployment reduces average waiting time by approximately 19%, while the four-node simulation further reduces it by up to 65%. Overall, this study demonstrates the advantages of cloud-distributed GenAI in maintaining character consistency and reducing generation latency, highlighting its potential value in multi-user collaborative story visualization applications.
+ER  - 
+
+TY  - JOUR
+T1  - A privacy-centric microservice framework for secure FHIR-based integration of heterogeneous medical data
+AU  - Ungurean, Ioan
+AU  - Gherman, Ovidiu Ionut
+AU  - Lavric, Alexandru
+AU  - Dimian, Mihai
+JO  - International Journal of Medical Informatics
+VL  - 216
+SP  - 106477
+PY  - 2026
+DA  - 2026/08/01/
+SN  - 1386-5056
+DO  - https://doi.org/10.1016/j.ijmedinf.2026.106477
+UR  - https://www.sciencedirect.com/science/article/pii/S1386505626002170
+KW  - FHIR
+KW  - Zero Trust
+KW  - Microservices
+KW  - Telemonitoring
+KW  - Privacy by design
+KW  - European health data space
+KW  - Row-level security
+AB  - Background
+Fragmentation across consumer wearables, hospital messaging systems, telehealth platforms, and cloud services impedes timely data reuse and increases privacy risks, for example through proprietary telemetry, legacy HL7v2 messages, intermittent home connectivity, and inconsistent consent enforcement.
+Objective
+To design and evaluate a privacy-centric microservice framework that integrates heterogeneous medical data into Fast Healthcare Interoperability Resources (FHIR) while sustaining sub-second end-to-dashboard latency under realistic network conditions.
+Methods
+We followed a security- and privacy-by-design process inspired by secure software development lifecycles, consolidating requirements from the GDPR, EHDS Regulation, and Zero Trust guidance into an explicit threat model. We built container-native services orchestrated with Kubernetes and enforced a Zero Trust posture using device-bound X.509 certificates and mutual TLS. A hot-swappable adapter layer normalized HL7v2/IEEE 11073/proprietary telemetry to FHIR resources and persisted them in PostgreSQL with a row-level security. Performance tests replayed wearable sessions through 50 concurrent Android emulators over Wi-Fi and 4G and a 5% random loss model. The outcomes were processing, ingestion, end-to-dashboard latencies, throughput, and resource utilization. Security probes assessed credential replay/clone, injection attempts, horizontal privilege escalation, and volumetric DoS.
+Results
+The processing interval from NIC reception to storage remained below 100 ms (95th percentile). On 4G (RTT ≈ 75 ms), the ingestion latency was 132 ms; with 5% random loss, the end-to-dashboard The security controls blocked credential replay/clone attempts, neutralized injected SQL, enforced row-level isolation, and reduced the observed request rate in an illustrative 50,000 SYN/s availability probe. These results represent an initial validation rather than a full penetration test; large-scale clinical deployments will require independent security assessments. The outcome is a Zero Trust FHIR reference implementation with an explicit threat model, device-bound enrollment, adapter-based normalization, row-level isolation, observability, and targeted validation.
+Conclusions
+A zero-trust microservice architecture can deliver EHDS-aligned privacy controls and real-time analytics without compromising performance. Beyond the reference implementation, the work contributes a structured security- and privacy-by-design methodology and explicit threat model that can guide similar digital-health platforms.
+ER  - 
+
+TY  - JOUR
+T1  - A telemetry dataset on resource utilisation and power consumption in the edge-cloud continuum
+AU  - Kapetanidou, Ioanna Angeliki
+AU  - Kotsiopoulos, Thanasis
+AU  - Thanasoulis, Giorgos
+AU  - Bizopoulos, Paschalis
+AU  - Liatifis, Athanasios
+AU  - Skoularikis, Manolis
+AU  - Nizamis, Alexandros
+AU  - Sarigiannidis, Panagiotis
+AU  - Votis, Konstantinos
+JO  - Data in Brief
+VL  - 66
+SP  - 112734
+PY  - 2026
+DA  - 2026/06/01/
+SN  - 2352-3409
+DO  - https://doi.org/10.1016/j.dib.2026.112734
+UR  - https://www.sciencedirect.com/science/article/pii/S2352340926002878
+KW  - Computing continuum
+KW  - Kubernetes
+KW  - Infrastructure monitoring
+KW  - Energy
+KW  - Performance
+KW  - Workloads
+KW  - Edge device
+AB  - This paper presents a telemetry dataset capturing resource utilization and power consumption metrics across the ENACT edge-cloud continuum. The dataset contains empirical telemetry collected in real-time for both infrastructure nodes and application workloads. More specifically, a distributed weather forecasting scenario has been emulated, comprising five pods: two different weather data sources, two forecasting services (one per node/computing layer) and one long-term storage pool. A cloud-based machine and an edge device belonging to the same Kubernetes cluster have been considered for the deployment of the application pods, corresponding to heterogeneous computing tiers. Data acquisition was performed using ENACT’s Telemetry Data Collector and Monitoring Engine which measures telemetry and energy metrics at node and pod levels in real-time. The resulting dataset provides time-series records including CPU, memory and disk utilization, network throughput, and energy consumption for the cloud node, the edge node and the five application pods. Telemetry data was collected during two distinct phases: for a period with application workloads running normally and for a baseline period when applications were removed from the cluster. This allows for assessing the impact of the applications activity in terms of resource usage and energy consumption. This dataset offers valuable insights for the research community in distributed systems, the edge-cloud continuum and cognitive computing, wherein datasets on real-world data, especially reflecting both infrastructure-level and application-level telemetry, are currently very limited. It is particularly useful for developers and research scientists that require such data for tasks such as training and fine-tuning time-series forecasting models, benchmarking anomaly detection models and validating scheduling algorithms and energy-aware strategies, to name a few.
+ER  - 
+
+TY  - JOUR
+T1  - Understanding hot interconnects with an extensive benchmark survey
+AU  - Li, Yuke
+AU  - Qi, Hao
+AU  - Lu, Gang
+AU  - Jin, Feng
+AU  - Guo, Yanfei
+AU  - Lu, Xiaoyi
+JO  - BenchCouncil Transactions on Benchmarks, Standards and Evaluations
+VL  - 2
+IS  - 3
+SP  - 100074
+PY  - 2022
+DA  - 2022/07/01/
+SN  - 2772-4859
+DO  - https://doi.org/10.1016/j.tbench.2022.100074
+UR  - https://www.sciencedirect.com/science/article/pii/S2772485922000618
+KW  - Benchmarks
+KW  - Interconnects
+KW  - RDMA
+AB  - Understanding the designs and performance characterizations of hot interconnects on modern data center and high-performance computing (HPC) clusters is a fruitful research topic in recent years. The rapid and continuous growth of high-bandwidth and low-latency communication requirements for various types of data center and HPC applications (such as big data, deep learning, and microservices) has been pushing the envelope of advanced interconnect designs. We believe this is high time to investigate the performance characterizations of representative hot interconnects with different benchmarks. Hence, this paper presents an extensive survey of state-of-the-art hot interconnects on data center and HPC clusters and the associated representative benchmarks to help the community to better understand modern interconnects. In addition, we characterize these interconnects by the related benchmarks under different application scenarios. We provide our perspectives on benchmarking data center interconnects based on our survey, experiments, and results.
+ER  - 
+
+TY  - JOUR
+T1  - Application of edge computing and IoT technology in supply chain finance
+AU  - Yin, Yuanxing
+AU  - Wang, Xinyu
+AU  - Wang, Huan
+AU  - Lu, Baoli
+JO  - Alexandria Engineering Journal
+VL  - 108
+SP  - 754
+EP  - 763
+PY  - 2024
+DA  - 2024/12/01/
+SN  - 1110-0168
+DO  - https://doi.org/10.1016/j.aej.2024.09.016
+UR  - https://www.sciencedirect.com/science/article/pii/S1110016824010305
+KW  - Supply chain finance
+KW  - Blockchain
+KW  - Edge computing
+KW  - Risk assessment
+AB  - This study proposes an IoT data management framework based on blockchain and edge computing and conducts detailed simulation experiment design and performance evaluation for the field of supply chain finance. Previous methods often struggled with high latency, limited scalability, and inadequate risk management, and to address these issues, the experimental platform includes traditional centralized systems, distributed systems, blockchain-based systems, and edge computing + blockchain systems. By monitoring indicators such as data processing delay, data transmission delay, data retrieval time, system throughput, and data integrity of each platform, and introducing evaluation formulas for credit risk, operational risk, and market risk, the performance of different systems in processing supply chain financial data is comprehensively analyzed. The experimental results show that the edge computing + blockchain system performs well in data processing efficiency, security, real-time, and system throughput, especially under high load conditions. Our market risk value is reduced to 0.015. This framework improves the efficiency and security of data transmission and effectively reduces credit risk and operational risk, providing an efficient and reliable solution for data management in supply chain finance.
+ER  - 
+
+TY  - JOUR
+T1  - Middleware-enforced Timed Causal Consistency for Apache Cassandra: An energy–performance–consistency evaluation against static consistency levels using YCSB
+AU  - SharifAldin, Hesam Nejati
+AU  - Pour, Farnoush Nayebi
+JO  - Software Impacts
+VL  - 28
+SP  - 100817
+PY  - 2026
+DA  - 2026/07/01/
+SN  - 2665-9638
+DO  - https://doi.org/10.1016/j.simpa.2026.100817
+UR  - https://www.sciencedirect.com/science/article/pii/S2665963826000072
+KW  - Apache Cassandra
+KW  - Consistency
+KW  - Replication
+KW  - Frequency-scaling
+KW  - Energy–performance
+KW  - Tools and monitoring
+AB  - We present a reproducible and open-source middleware-enforced consistency model — Strict Timed Causal Consistency (STCC) — designed as an external consistency layer for Cassandra, systematically compared against built-in static levels (ALL, QUORUM, ONE) in terms of energy, performance, and consistency trade-offs under YCSB workloads. Cassandra’s default consistency levels (e.g., ALL, QUORUM, ONE) are statically configured and unable to adapt to runtime variations in workload intensity or network conditions. To address this limitation, we introduce a fully functional middleware implementing Strict Timed Causal Consistency (STCC) — a hybrid model that combines client- and server-side causal guarantees with a configurable freshness bound Δ. STCC is non-intrusive and integrates seamlessly with unmodified Cassandra deployments, enabling adaptive consistency at runtime. The middleware integrates seamlessly with unmodified Cassandra instances, offering tunable freshness bounds (Δ) and causal guarantees across geo-replicated nodes without modifying the core database engine. The package includes automation tools for YCSB-based workload execution, CPU frequency control via cpupower, and energy monitoring using SNMP-enabled PDUs and dstat. This framework targets cloud engineers, distributed systems researchers, and middleware designers seeking to analyze or optimize consistency–latency–energy trade-offs under realistic deployment conditions. Our experiments validated on a 24-node Cassandra cluster distributed across three Cassandra’s data centers, the system is publicly released with full documentation to support reproducible and extensible experimentation.
+ER  - 
+
+TY  - JOUR
+T1  - EdgeKV: Decentralized, scalable, and consistent storage for the edge
+AU  - Sonbol, Karim
+AU  - Özkasap, Öznur
+AU  - Al-Oqily, Ibrahim
+AU  - Aloqaily, Moayad
+JO  - Journal of Parallel and Distributed Computing
+VL  - 144
+SP  - 28
+EP  - 40
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 0743-7315
+DO  - https://doi.org/10.1016/j.jpdc.2020.05.009
+UR  - https://www.sciencedirect.com/science/article/pii/S0743731520302884
+KW  - Edge computing
+KW  - Distributed systems
+KW  - Key–value store
+KW  - DHT
+KW  - Consistency
+AB  - Edge computing moves the computation closer to the data and the data closer to the user to overcome the high latency communication of cloud computing. Storage at the edge allows data access with high speeds that enable latency-sensitive applications in areas such as autonomous driving and smart grid. However, several distributed services are typically designed for the cloud and building an efficient edge-enabled storage system is challenging because of the distributed and heterogeneous nature of the edge and its limited resources. In this paper, we propose EdgeKV, a decentralized storage system designed for the network edge. EdgeKV offers fast and reliable storage, utilizing data replication with strong consistency guarantees. With a location-transparent and interface-based design, EdgeKV can scale with a heterogeneous system of edge nodes. We implement a prototype of the EdgeKV modules in Golang and evaluate it in both the edge and cloud settings on the Grid’5000 testbed. We utilize the Yahoo! Cloud Serving Benchmark (YCSB) to analyze the system’s performance under realistic workloads. Our evaluation results show that EdgeKV outperforms the cloud storage setting with both local and global data access with an average write response time and throughput improvements of 26% and 19% respectively under the same settings. Our evaluations also show that EdgeKV can scale with the number of clients, without sacrificing performance. Finally, we discuss the energy efficiency improvement when utilizing edge resources with EdgeKV instead of a centralized cloud.
+ER  - 
+
+TY  - JOUR
+T1  - Governance-as-Code: Managing Agentic AI with a Distributed Dual Proxy Gateway
+AU  - Kumi, Sandra
+AU  - Lomotey, Richard K.
+AU  - Deters, Ralph
+JO  - Procedia Computer Science
+VL  - 272
+SP  - 122
+EP  - 130
+PY  - 2025
+DA  - 2025/01/01/
+T2  - 16th International Conference on Emerging Ubiquitous Systems and Pervasive Networks / 15th International Conference on Current and Future Trends of Information and Communication Technologies in Healthcare
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2025.10.187
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050925035343
+KW  - Agentic AI
+KW  - LLM Gateway
+KW  - Management of Agentic AI
+KW  - Security
+AB  - The rapid adoption of large-language models (LLMs) has shifted enterprise AI from model-centric experimentation to production-scale, policy-constrained deployments. Traditional “LLM-as-a-service” governance breaks down when LLMs are embedded in agentic execution loops that plan, act, observe, and adapt while calling external tools. This paper traces the architectural evolution from embedded wrappers and sidecar proxies to a multi-plane, dual-proxy gateway, in which lightweight edge proxies and heavyweight core proxies cooperate to provide low-latency guardrails, global policy enforcement, and verifiable attestation chains. We introduce a governance-as-code approach that compiles compliance workflows into WebAssembly (Wasm) modules. Edge proxies execute these modules, obtain cryptographic signatures from specialized microservices, and forward only fully attested prompts to the core proxy, which ultimately forwards them to the LLM. Micro-benchmarks show that Wasm-mediated validation adds ≤ 20 ns overhead for CPU-bound tasks and ≈ 120 ns when serializing complex data types negligible relative to LLM inference times. The design achieves auditable, decentralized governance with good performance, laying the groundwork for high-assurance, tool-using agentic AI in the enterprise.
+ER  - 
+
+TY  - JOUR
+T1  - Iris RESTful Server and IrisTileSource: An Iris implementation for existing OpenSeaDragon viewers
+AU  - Landvater, Ryan Erik
+AU  - Kathawa, Navin
+AU  - Yousif, Mustafa
+AU  - Balis, Ulysses
+JO  - Journal of Pathology Informatics
+VL  - 20
+SP  - 100530
+PY  - 2026
+DA  - 2026/01/01/
+SN  - 2153-3539
+DO  - https://doi.org/10.1016/j.jpi.2025.100530
+UR  - https://www.sciencedirect.com/science/article/pii/S2153353925001166
+KW  - Digital pathology
+KW  - Whole-slide image
+KW  - Iris
+KW  - Iris File Extension
+KW  - RESTful
+KW  - OpenSeaDragon
+KW  - TileSource
+AB  - The Iris File Extension (IFE) is a low overhead performance-oriented whole-slide image (WSI) file format designed to improve the image rendering experience for pathologists and simplify image management for system administrators. However, static hypertext transfer protocol (HTTP) file servers cannot natively stream subregions of high-resolution image files, such as the IFE. The majority of contemporary WSI viewer systems are designed as browser-based web applications and leverage OpenSeaDragon as the tile-based rendering framework. These systems convert WSI files to Deep Zoom Images (DZI) for compatibility with simple static HTTP file servers. To address this limitation, we have developed the Iris RESTful Server, a low-overhead HTTP server with a RESTful application programming interface (API) that is natively compatible with the DICOMweb WADO-RS API. Written in C++ with Boost Beast HTTP and Asio networking libraries atop the public IFE libraries, the server offers both security and high performance. Testing shows that a single Raspberry Pi equivalent system can handle a peak of 5061 req./s (average 3883 req./s) with a median latency of 21 ms on a private (i.e., hospital) network. We also developed and merged a new OpenSeaDragon TileSource, compatible with the Iris RESTful API, into the next OpenSeaDragon release, enabling simple and immediate drop-in replacement of DZI images within WSI viewer stacks. Designed as a secure cross-origin resource sharing microservice, this architecture includes detailed deployment instructions for new or existing WSI workflows, and the public examples.restful.irisdigitalpathology.org subdomain is provided as a development tool to accelerate WSI web viewer development. All relevant Iris software is available under the open-source MIT software license.
+ER  - 
+
+TY  - JOUR
+T1  - Analysis and evaluation of the riak cluster environment in distributed databases
+AU  - Topcu, Ahmet Ercan
+AU  - Rmis, Aimen Mukhtar
+JO  - Computer Standards & Interfaces
+VL  - 72
+SP  - 103452
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 0920-5489
+DO  - https://doi.org/10.1016/j.csi.2020.103452
+UR  - https://www.sciencedirect.com/science/article/pii/S0920548919302065
+KW  - Nosql database
+KW  - Big data riak
+KW  - Basho-bench
+KW  - Cluster Structured data
+AB  - ABSTRACT
+Many institutions and companies undergoing technological developments have been producing large amounts of structured and unstructured data. Special databases are required to deal with such data and NoSQL databases have thus emerged. They are widely used in cloud databases and distributed systems. In the era of big data, these databases provide a scalable solution with high availability. In this context, we need new architectures in order to store more and more different kinds of data. To obtain a good structure for large and diverse data, structures must be tested and analyzed in depth with the use of different benchmark tools. In this paper, we test the Riak key-value database to measure its performance in terms of throughput and latency, where huge amounts of data are stored and retrieved in different sizes in a distributed database environment. The throughput and latency of the NoSQL database in different types of experiments and with different sizes of data are compared. As we increase the data size in the experiments, an increase in the number of threads leads to better throughput and latency factor was reduced. High performance results are obtained for only read operations for all experiments. We observed that performance advanced when there was only read operations compared with a mix of read and update operations. Moreover, our findings intensify the understanding of the distributed database and have to help future developers through the experimental results shown in this paper.
+ER  - 
+
+TY  - JOUR
+T1  - MAC-authenticated one-time sessions with atomic registry consumption for credential-minimizing authorization
+AU  - Kaur, Geet Kiran
+AU  - Kaur, Ranjit
+AU  - Singh, Jaswinder
+JO  - Array
+VL  - 32
+SP  - 101260
+PY  - 2026
+DA  - 2026/12/01/
+SN  - 2590-0056
+DO  - https://doi.org/10.1016/j.array.2026.101260
+UR  - https://www.sciencedirect.com/science/article/pii/S2590005626005837
+KW  - Credential minimization
+KW  - One-time sessions
+KW  - Bearer tokens
+KW  - Session registry
+KW  - MAC-authenticated records
+KW  - Atomic consume
+KW  - Replay prevention
+AB  - ETC (Ephemeral Trust Computing) is a credential-minimizing authorization architecture that avoids storing long-lived authenticators at the protected resource server (RS). An issuer mints a uniformly random 256-bit bearer session identifier with a 300s TTL and stores a short-lived, MAC-authenticated session record in a registry. A request is authorized only if RS (i) retrieves the record, (ii) verifies an issuer HMAC over authenticated record fields, (iii) validates request bindings (w,r,a) and expiry, and (iv) atomically consumes the record, enforcing accept-at-most-once semantics. The design distinguishes cryptographic assumptions (SHA-256, HMAC, TLS) from operational assumptions (registry atomicity/consistency, bounded clock skew, and issuer-side policy enforcement at the AS–ISS boundary). We implement ETC as containerized microservices with pluggable registry backends (in-memory, Redis, PostgreSQL) and a fail-closed verifier. In a contention audit with up to 32 concurrent requests per session identifier (300 total runs across backends and concurrency levels), Redis and PostgreSQL achieve strict single-use (exactly one acceptance per run). In a networked critical-path experiment (fresh session per trial), mean issuance+store+authorize latency is 13.5ms (Redis) versus 16.5ms (PostgreSQL) in our measured environment. In a 3-instance RS deployment behind a round-robin load balancer, we observe stable mean authorization latency of 1.17ms and aggregate throughput up to 23.8k req/s under 100 concurrent clients in our synthetic harness (local deployment; single-machine testbed). We quantify credential minimization as reducing long-lived secret material at RS from Θ(N) per-principal secrets in common deployments to Θ(1) verifier secrets (with an explicit blast-radius discussion), and we benchmark ETC against JWT, JWT+revocation, OAuth2 introspection, and server sessions under identical harness assumptions.
+ER  - 
+
+TY  - JOUR
+T1  - Experimental evaluation of architectural software performance design patterns in microservices
+AU  - Meijer, Willem
+AU  - Trubiani, Catia
+AU  - Aleti, Aldeida
+JO  - Journal of Systems and Software
+VL  - 218
+SP  - 112183
+PY  - 2024
+DA  - 2024/12/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112183
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224002279
+KW  - Design patterns
+KW  - Microservice architectures
+KW  - Performance evaluation
+AB  - Microservice architectures and design patterns enhance the development of large-scale applications by promoting flexibility. Industrial practitioners perceive the importance of applying architectural patterns but they struggle to quantify their impact on system quality requirements. Our research aims to quantify the effect of design patterns on system performance metrics, e.g., service latency and resource utilization, even more so when the patterns operate in real-world environments subject to heterogeneous workloads. We built a cloud infrastructure to host a well-established benchmark system that represents our test bed, complemented by the implementation of three design patterns: Gateway Aggregation, Gateway Offloading, Pipe and Filters. Real performance measurements are collected and compared with model-based predictions that we derived as part of our previous research, thus further consolidating the actual impact of these patterns. Our results demonstrate that, despite the difficulty to parameterize our benchmark system, model-based predictions are in line with real experimentation, since the performance behaviors of patterns, e.g., bottleneck switches, are mostly preserved. In summary, this is the first work that experimentally demonstrates the performance behavior of microservices-based architectural patterns. Results highlight the complexity of evaluating the performance of design patterns and emphasize the need for complementing theoretical models with empirical data.
+ER  - 
+
+TY  - JOUR
+T1  - Adaptive confidence-gating: A runtime mechanism for event-rate control in latency-sensitive distributed systems under network degradation
+AU  - Tarasov, Nikita
+AU  - Zinko, Roman
+JO  - Journal of Network and Computer Applications
+VL  - 256
+SP  - 104588
+PY  - 2026
+DA  - 2026/12/01/
+SN  - 1084-8045
+DO  - https://doi.org/10.1016/j.jnca.2026.104588
+UR  - https://www.sciencedirect.com/science/article/pii/S1084804526001633
+KW  - Cyber–physical systems
+KW  - Edge computing
+KW  - Network resilience
+KW  - Network QoS
+KW  - Distributed event-driven systems
+KW  - Network impairment
+KW  - Edge-to-cloud latency
+KW  - Distributed event filtering
+KW  - Runtime event control
+KW  - Degraded communication
+AB  - Distributed event-driven systems operating over degraded networks face a fundamental control challenge: latency, reliability, and event-flow stability are typically treated as independent concerns, leading to unpredictable tail-latency behaviour and information overload at downstream consumers when link quality declines. This paper introduces adaptive confidence-gating (ACG), a formally specified runtime mechanism that dynamically adjusts event-filtering thresholds based on jointly observed network state — latency deviation, packet-loss rate, and event-rate pressure — while unconditionally preserving high-priority events through a severity-aware override path. Unlike static threshold or load-shedding schemes, ACG treats network-driven event-rate control as an explicit, measurable design commitment, enabling joint optimisation of end-to-end latency, goodput ratio, and downstream information-flow stability. A fully containerised reference implementation integrating edge-based inference, latency-aware event fusion, and schema-driven event abstraction is evaluated under systematic network degradation using publicly available datasets; the released artifact shows low nominal latency, graceful degradation despite substantial impairment in the harshest released loss profiles, and improved event-rate stability in the dedicated controller benchmark relative to PID and AIMD baselines, with statistical analysis provided in the accompanying artifact materials. A qualitative design-relevance check with domain practitioners indicates alignment between the proposed architectural concerns and recognised operational challenges in degraded-network cyber–physical systems, serving as an initial problem-framing validation rather than empirical validation. The primary contribution is a reusable, reproducible runtime mechanism with controlled evidence under network impairment; the source code and supporting implementation materials are publicly available.
+ER  - 
+
+TY  - JOUR
+T1  - Transparent serverless execution of Python multiprocessing applications
+AU  - Arjona, Aitor
+AU  - Finol, Gerard
+AU  - López, Pedro García
+JO  - Future Generation Computer Systems
+VL  - 140
+SP  - 436
+EP  - 449
+PY  - 2023
+DA  - 2023/03/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2022.10.038
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X22003612
+KW  - Transparency
+KW  - Access transparency
+KW  - Serverless
+KW  - FaaS
+KW  - Multiprocessing
+KW  - Parallel programming
+AB  - Access transparency means that both local and remote resources are accessed using identical operations. With transparency, unmodified single-machine applications could run over disaggregated compute, storage, and memory resources. Hiding the complexity of distributed systems through transparency would have great benefits, like scaling-out local-parallel scientific applications over flexible disaggregated resources in the Cloud. This paper presents a performance evaluation where we assess the feasibility of access transparency over state-of-the-art Cloud disaggregated resources for Python multiprocessing applications. We have interfaced the multiprocessing module with an implementation that transparently runs processes on serverless functions and uses an in-memory data store for shared state. To evaluate transparency, we run in the Cloud four unmodified applications: Uber Research’s Evolution Strategies, Baselines-AI’s Proximal Policy Optimization, Pandaral.lel’s dataframe, and Scikit Learn’s Hyperparameter tuning. We compare execution time and scalability of the same application running over disaggregated resources using our library, with the single-machine Python multiprocessing libraries in a large VM. For equal resources, applications efficiently using message-passing abstractions achieve comparable results despite the significant overheads of remote communication. Other shared-memory intensive applications do not perform due to high remote memory latency. The results show that Python’s multiprocessing library design is an enabler towards transparency: legacy applications using efficient disaggregated abstractions can transparently scale beyond VM limited resources for increased parallelism without changing the underlying code or architecture.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient Agentic AI at the Edge: Exception-Triggered Reasoning for IoT Microservices
+AU  - Khan, Zahid
+AU  - Driss, Maha
+AU  - Boulila, Wadii
+AU  - Ma, Junchao
+JO  - Procedia Computer Science
+VL  - 292
+SP  - 5175
+EP  - 5185
+PY  - 2026
+DA  - 2026/01/01/
+T2  - 30th International Conference on Knowledge Based and Intelligent Information and Engineering Systems
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2026.10.088
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050926037476
+KW  - IoT orchestration
+KW  - microservices
+KW  - large language models
+KW  - adaptive control
+KW  - edge computing
+KW  - exception handling
+KW  - NAB
+AB  - In dynamic environments, IoT microservice orchestration often involves a difficult choice between two imperfect solutions. Rule-based controllers are fast and predictable, but brittle when workloads or failure modes drift outside the regimes for which their thresholds were tuned. Large Language Models (LLMs), as a form of generative AI, can serve as agentic decision-makers that reason over new situations without explicit reprogramming. However, invoking them at every control tick is impractical for edge deployments due to high latency, high cost, and limited reliability. We propose Exception-Triggered LLM Reasoning (ETLR), a hybrid orchestration architecture in which a deterministic rule-based controller handles routine decisions and an agentic reasoning module is engaged selectively only when an auditable exception detector fags a situation that the rules cannot handle. A validator enforces a closed action schema and ensures graceful degradation on malformed outputs. We evaluate ETLR on a trace-driven simulator fed with three labeled workloads from the Numenta Anomaly Benchmark (NAB), against three baselines: a pure rule-based controller, a Rule+Heuristic baseline that shares the same exception detector with a deterministic fallback, and an LLM-on-every-tick controller using Llama 3.2 3B served locally. Aggregated across the three scenarios, ETLR reduces the SLO-violation rate from 31.30% (rule-based) to 2.24%, while invoking the LLM only 6.4 times per 600-tick run on average, a rate compatible with edge energy budgets. In the hard-failure scenario specifically, ETLR attains 6.72% SLO violations with 19.3 LLM calls per run, and reduces the aggregate recovery time from 187.8 ticks (rule-based) to 13.4 ticks. A key negative result is that LLM-always is actively harmful: the model exhibits hallucination-like behavior, producing 49.3% aggregate SLO violations, including 23.2% to 25.7% violations in steady and spike scenarios where rule-based is violation-free. This motivates selective activation as both a performance and an intelligence-efficiency principle and positions ETLR as a step toward fully agentic IoT orchestration systems.
+ER  - 

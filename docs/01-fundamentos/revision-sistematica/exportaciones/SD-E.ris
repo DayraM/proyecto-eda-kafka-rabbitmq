@@ -1,0 +1,119 @@
+TY  - JOUR
+T1  - A model-driven approach for continuous performance engineering in microservice-based systems
+AU  - Cortellessa, Vittorio
+AU  - Di Pompeo, Daniele
+AU  - Eramo, Romina
+AU  - Tucci, Michele
+JO  - Journal of Systems and Software
+VL  - 183
+SP  - 111084
+PY  - 2022
+DA  - 2022/01/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2021.111084
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121221001813
+KW  - Performance engineering
+KW  - Model-driven engineering
+KW  - Microservices
+KW  - Software refactoring
+KW  - Software evolution
+KW  - Continuous deployment
+AB  - Microservices are quite widely impacting on the software industry in recent years. Rapid evolution and continuous deployment represent specific benefits of microservice-based systems, but they may have a significant impact on non-functional properties like performance. Despite the obvious relevance of this property, there is still a lack of systematic approaches that explicitly take into account performance issues in the lifecycle of microservice-based systems. In such a context of evolution and re-deployment, Model-Driven Engineering techniques can provide major support to various software engineering activities, and in particular they can allow managing the relationships between a running system and its architectural model. In this paper, we propose a model-driven integrated approach that exploits traceability relationships between the monitored data of a microservice-based running system and its architectural model to derive recommended refactoring actions that lead to performance improvement. The approach has been applied and validated on two microservice-based systems, in the domain of e-commerce and ticket reservation, respectively, whose architectural models have been designed in UML profiled with MARTE.
+ER  - 
+
+TY  - JOUR
+T1  - Ordered scheduling in control-flow distributed transactional memory
+AU  - Poudel, Pavan
+AU  - Rai, Shishir
+AU  - Guragain, Swapnil
+JO  - Theoretical Computer Science
+VL  - 993
+SP  - 114463
+PY  - 2024
+DA  - 2024/04/27/
+SN  - 0304-3975
+DO  - https://doi.org/10.1016/j.tcs.2024.114463
+UR  - https://www.sciencedirect.com/science/article/pii/S0304397524000781
+KW  - Distributed system
+KW  - Transactional memory
+KW  - Scheduling
+KW  - Control-flow model
+KW  - Predefined order
+KW  - Execution time
+KW  - Communication cost
+KW  - Competitive ratio
+AB  - Consider the control-flow model of transaction execution in a distributed system modeled as a communication graph where shared objects positioned at nodes of the graph are immobile but the transactions accessing the objects send requests to the nodes where objects are located to read/write those objects. The control-flow model offers benefits to applications in which the movement of shared objects is costly due to their sizes and security purposes. In this paper, we study the ordered scheduling problem of committing dependent transactions according to their predefined priorities in this model. The considered problem naturally arises in areas, such as loop parallelization and state-machine-based computing, where producing executions equivalent to a priority order is needed to satisfy certain properties. Specifically, we study ordered scheduling considering two performance metrics fundamental to any distributed system: (i) execution time - total time to commit all the transactions and (ii) communication cost - the total distance traversed in accessing required shared objects. We design scheduling algorithms that are individually or simultaneously efficient for both the metrics and rigorously evaluate them through several benchmarks on random and grid graphs, validating their efficiency. To our best knowledge, this is the first study of ordered scheduling in the control-flow model of distributed transaction execution.
+ER  - 
+
+TY  - JOUR
+T1  - On the integration of Blockchain and legacy systems: a framework for high consistency and low latency of distributed transactions
+AU  - Yassine, Ayadi
+AU  - Charroux, Benoît
+AU  - Sliman, Layth
+JO  - Procedia Computer Science
+VL  - 270
+SP  - 1906
+EP  - 1915
+PY  - 2025
+DA  - 2025/01/01/
+T2  - 29th International Conference on Knowledge-Based and Intelligent Information & Engineering Systems (KES 2025)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2025.09.311
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050925029849
+KW  - Transactions
+KW  - Framework
+KW  - Blockchain
+KW  - Distributed systems
+KW  - Event-driven
+KW  - Scalability
+AB  - Transactional systems have been designed to deal with specific database models, such as centralized versus decentralized databases like blockchain. This heterogeneity brings many constraints on the integration of the different systems involved in collaborative business processes, leading to sacrificing either consistency or low latency. Hence, a unified approach that can handle high-volume streaming transactions while ensuring data consistency and low latency is required. To achieve this objective, in this work, we analyze the limitations of these existing transactional models, particularly those relying on log-based mechanisms for durability and recovery. Then, we propose a Transactional Framework that unifies diverse transactional models through decentralized, event-driven, end to end transactional mechanisms. Our solution integrates adaptive compensation strategies to correct errors in real time and prevent duplicate processing while efficiently managing streaming data. By consolidating different transaction models into a single cohesive system, our framework addresses also scalability in order to maintain data coherence under high loads. Our evaluation demonstrates that this approach provides a robust, scalable, and efficient solution for modern transactional environments.
+ER  - 
+
+TY  - JOUR
+T1  - Transactions across serverless functions leveraging stateful dataflows
+AU  - de Heus, Martijn
+AU  - Psarakis, Kyriakos
+AU  - Fragkoulis, Marios
+AU  - Katsifodimos, Asterios
+JO  - Information Systems
+VL  - 108
+SP  - 102015
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0306-4379
+DO  - https://doi.org/10.1016/j.is.2022.102015
+UR  - https://www.sciencedirect.com/science/article/pii/S0306437922000229
+KW  - Serverless
+KW  - Transactions
+KW  - FaaS
+KW  - Two-phase commit
+KW  - Sagas
+KW  - Streaming dataflows
+AB  - Serverless computing is currently the fastest-growing cloud services segment. The most prominent serverless offering is Function-as-a-Service (FaaS), where users write functions and the cloud automates deployment, maintenance, and scalability. Although FaaS is a good fit for executing stateless functions, it does not adequately support stateful constructs like microservices and scalable, low-latency cloud applications. Recently, there have been multiple attempts to add first-class support for state in FaaS systems, such as Microsoft Orleans, Azure Durable Functions, or Beldi. These approaches execute business code inside stateless functions, handing over their state to an external database. In contrast, approaches such as Apache Flink’s StateFun follow a different design: a dataflow system such as Apache Flink handles all state management, messaging, and checkpointing by executing a stateful dataflow graph providing exactly-once state processing guarantees. This design relieves programmers from having to “pollute” their business logic with distributed systems error checking, management, and mitigation. Although programmers can easily develop applications without worrying about messaging and state management, executing transactions across stateful functions remains an open problem. In this paper, we introduce a programming model and implementation for transaction orchestration of stateful serverless functions. Our programming model supports serializable distributed transactions with two-phase commit, as well as eventually consistent workflows with Sagas. We design and implement our programming model on Apache Flink StateFun to leverage Flink’s exactly-once processing and state management guarantees. Our experiments show that the approach of building transactional systems on top of dataflow graphs can achieve very high throughput, but with latency overhead due to checkpointing mechanism guaranteeing the exactly-once processing. We compare our approach to Beldi that implements two-phase commit on AWS lambda functions backed by DynamoDB for state management, as well as an implementation of a system that makes use of CockroachDB as its backend.
+ER  - 
+
+TY  - JOUR
+T1  - Fuzzing microservices: A series of user studies in industry on industrial systems with EvoMaster
+AU  - Zhang, Man
+AU  - Arcuri, Andrea
+AU  - Li, Yonggang
+AU  - Liu, Yang
+AU  - Xue, Kaiming
+AU  - Wang, Zhao
+AU  - Huo, Jian
+AU  - Huang, Weiwei
+JO  - Science of Computer Programming
+VL  - 246
+SP  - 103322
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2025.103322
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642325000619
+KW  - Empirical industrial study
+KW  - Automated test generation
+KW  - SBST
+KW  - Fuzzing
+KW  - Microservices
+AB  - With several microservice architectures comprising thousands of web services in total, used to serve 630 million customers, companies like Meituan face several challenges in the verification and validation of their software. The use of automated techniques, especially advanced AI-based ones, could bring significant benefits here. EvoMaster is an open-source test case generation tool for web services, that exploits the latest advances in the field of Search-Based Software Testing research. This paper reports on our experience of integrating the EvoMaster tool in the testing processes at Meituan over almost 2 years (i.e., between October 2021 and July 2023). Two user studies were carried out in 2021 (with two industrial APIs) and in 2023 (with three industrial APIs) to evaluate two versions of EvoMaster (i.e., v1.3.0 and v1.6.1), respectively, in tackling the test generation for industrial web services which are parts of a large e-commerce microservice system. The two user studies involve in total 321,131 lines of code from these five APIs and 27 industrial participants at Meituan. Questionnaires and interviews were carried out in both user studies with the engineers and managers at Meituan. The two user studies demonstrate clear advantages of EvoMaster (in terms of code coverage and fault detection) and the urgent need to have such a fuzzer in industrial microservices testing. Given its clear advantages, EvoMaster now has been integrated into the industrial testing pipelines at Meituan. To study how these results could generalize, a follow up user study was done in 2024 (with EvoMaster v2.0.0) with five engineers in the five different companies. Our results show that, besides their clear usefulness, there are still many critical challenges that the research community needs to investigate to improve performance further.
+ER  - 

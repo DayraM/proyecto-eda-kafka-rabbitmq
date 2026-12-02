@@ -1,0 +1,89 @@
+TY  - JOUR
+T1  - A type system for enforcing serializability of distributed transactions with mixed consistency
+AU  - Zhao, Xin
+AU  - Lu, Kai
+JO  - Journal of Computer Languages
+VL  - 87
+SP  - 101394
+PY  - 2026
+DA  - 2026/05/01/
+SN  - 2590-1184
+DO  - https://doi.org/10.1016/j.cola.2026.101394
+UR  - https://www.sciencedirect.com/science/article/pii/S2590118426000109
+KW  - Type systems
+KW  - Operational semantics
+KW  - Distributed transactions
+KW  - Replicated data types
+AB  - Distributed transactions that access multiple replicated objects face scalability issues when each operation is executed under strong consistency. Weakening consistency levels for some operations may improve performance, particularly for replicated data types such as CRDTs. However, using operations with different consistency levels within the same transaction complicates reasoning about correctness. In this work, we assume that correct transactions are serializable, meaning that the actual execution of a transaction is equivalent to a sequential execution without interleaving operations with equivalent behavior. For concurrent transactions, locks on shared locations can be used to avoid conflicts. However, if the locks are not chosen wisely, performance can be negatively affected (due to excessive locking) or isolation can be compromised (due to insufficient locking). This paper proposes a type system that statically records information about accessed reference locations to safely approximate the required locks to ensure transaction isolation. Additionally, the type system tracks the information flow, enforcing a non-interference property between data accessed under different consistency levels. This allows the type system to enforce transaction serializability and reorder operations with weak consistency. To enhance scalability, we introduce commutative operations to reduce coordination among replicas. We formalize the type system for a typed concurrent lambda calculus with shared references, consistency labels, and transactions. We prove type soundness and the serializability of transactions by demonstrating the equivalence of the concurrent language with a language where transactions are serialized in a trivial manner.
+ER  - 
+
+TY  - JOUR
+T1  - On the integration of Blockchain and legacy systems: a framework for high consistency and low latency of distributed transactions
+AU  - Yassine, Ayadi
+AU  - Charroux, Benoît
+AU  - Sliman, Layth
+JO  - Procedia Computer Science
+VL  - 270
+SP  - 1906
+EP  - 1915
+PY  - 2025
+DA  - 2025/01/01/
+T2  - 29th International Conference on Knowledge-Based and Intelligent Information & Engineering Systems (KES 2025)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2025.09.311
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050925029849
+KW  - Transactions
+KW  - Framework
+KW  - Blockchain
+KW  - Distributed systems
+KW  - Event-driven
+KW  - Scalability
+AB  - Transactional systems have been designed to deal with specific database models, such as centralized versus decentralized databases like blockchain. This heterogeneity brings many constraints on the integration of the different systems involved in collaborative business processes, leading to sacrificing either consistency or low latency. Hence, a unified approach that can handle high-volume streaming transactions while ensuring data consistency and low latency is required. To achieve this objective, in this work, we analyze the limitations of these existing transactional models, particularly those relying on log-based mechanisms for durability and recovery. Then, we propose a Transactional Framework that unifies diverse transactional models through decentralized, event-driven, end to end transactional mechanisms. Our solution integrates adaptive compensation strategies to correct errors in real time and prevent duplicate processing while efficiently managing streaming data. By consolidating different transaction models into a single cohesive system, our framework addresses also scalability in order to maintain data coherence under high loads. Our evaluation demonstrates that this approach provides a robust, scalable, and efficient solution for modern transactional environments.
+ER  - 
+
+TY  - JOUR
+T1  - Next generation stock exchange: Recurrent neural learning model for distributed ledger transactions
+AU  - Bansal, Gaurang
+AU  - Chamola, Vinay
+AU  - Kaddoum, Georges
+AU  - Piran, Md. Jalil
+AU  - Alrashoud, Mubarak
+JO  - Computer Networks
+VL  - 193
+SP  - 107998
+PY  - 2021
+DA  - 2021/07/05/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2021.107998
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128621001183
+KW  - Blockchain
+KW  - Machine learning
+KW  - Commerce
+KW  - IOTA
+KW  - Stock exchange
+KW  - LSTM
+KW  - FinTech
+AB  - A distributed stock exchange system encompasses multiple network hosts that participate in the sharing and exchange of resources. In such exchanges, the mediator or stock exchange must manage and delineate all operations in a cohesive manner. Stock exchange (SE) also acts as the transaction manager to provide consistent, isolated, durable, and atomic transactions for participating entities. However, the work for the stock exchange is not so straightforward as it may sound. With multiple transactions happening per second, the global serializability and concurrency control becomes an issue resulting in multiple threats and vulnerabilities. We propose a novel stock exchange that integrates time series prediction to distributed transactions and understanding the rapid global transactions and limitations of resources at the stock exchange. We use distributed acyclic graph (DAG) based distributed ledger technology IOTA to provide security and consensus for independent users. The paper proposes a time-variant model that adjusts its predictions based on transactions, moments of observations, participating entities, and history. We show that our model outcasts other state-of-art schemes in terms of prediction accuracy. Also, the model is fair, fast, and scalable to handle millions of transactions per second.
+ER  - 
+
+TY  - JOUR
+T1  - Transparent speculation in geo-replicated transactional data stores
+AU  - Li, Zhongmiao
+AU  - Romano, Paolo
+AU  - Roy, Peter Van
+JO  - Journal of Parallel and Distributed Computing
+VL  - 143
+SP  - 129
+EP  - 147
+PY  - 2020
+DA  - 2020/09/01/
+SN  - 0743-7315
+DO  - https://doi.org/10.1016/j.jpdc.2020.04.014
+UR  - https://www.sciencedirect.com/science/article/pii/S0743731520302768
+KW  - Data store
+KW  - Distributed transaction
+KW  - Geo-replication
+KW  - Strong consistency
+KW  - Speculation
+AB  - This work presents Speculative Transaction Replication (STR), a protocol that exploits transparent speculation techniques to enhance performance of geo-distributed, partially replicated transactional data stores. In addition, we define a new consistency model, Speculative Snapshot Isolation (SPSI), a variant of Snapshot Isolation (SI), which shelters applications from the subtle anomalies that arise when using speculative transaction processing techniques. STR provides a form of speculation that is fully transparent for programmers (it does not expose the effects of misspeculations to clients). Since the speculation techniques employed by STR satisfy SPSI, they can be leveraged by application programs in a transparent way, without requiring any source-code modification to applications designed to operate using SI. STR combines two key techniques: speculative reads, which allow transactions to observe pre-committed versions, which can reduce the ‘effective duration’ of pre-commit locks and enhance throughput; Precise Clocks, a novel timestamping mechanism that uses per-item timestamps with physical clocks, which together greatly enhance the probability of successful speculation. We assess STR’s performance on up to nine geo-distributed Amazon EC2 data centers, using both synthetic benchmarks as well as realistic benchmarks (TPC-C and RUBiS). Our evaluation shows that STR achieves throughput gains up to 11× and latency reduction up to 10× (with respect to non-speculative systems that ensure SI) in workloads characterized by low inter-data center contention. Furthermore, thanks to a self-tuning mechanism that dynamically and transparently enables and disables speculation, STR offers robust performance even when faced with unfavorable workloads that suffer from high misspeculation rates.
+ER  - 

@@ -1,0 +1,21 @@
+n,documento,C1,C2,C3,C4,R1,R2,R3,R4,R5
+1,Lee et al. (2025) · Anser-Saga,Sí,Sí,Sí,Sí,No,Sí,Sí,Sí,Sí
+2,Scaffidi Militone et al. (2024) · Hermes,Sí,Sí,Sí,Sí,No,Sí,Sí,Sí,Sí
+3,Chy et al. (2023) · Brokers en la JVM,Sí,Sí,Sí,Sí,Sí,No,Sí,Sí,Sí
+4,Daraghmi et al. (2022) · Saga mejorada,Sí,Sí,Sí,Sí,No,Sí,Sí,Sí,Sí
+5,Soethout et al. (2021) · Compromiso atómico,Sí,Sí,Sí,Sí,No,Sí,Sí,Sí,Sí
+6,Fan et al. (2020) · Protocolo 2PC*,Sí,Sí,Sí,Sí,No,Sí,Sí,Sí,Sí
+7,Munonye y Martinek (2020) · Serialización con búfer,Sí,Sí,Sí,Sí,No,Sí,Sí,No,Sí
+8,Yassine et al. (2025) · Transacciones y blockchain,Sí,Sí,Sí,Sí,No,Sí,Sí,No,Sí
+9,Melo et al. (2025) · Hyperledger Fabric,Sí,Sí,Sí,Sí,No,No,Sí,Sí,Sí
+10,Maharjan et al. (2023) · Benchmarking de colas,Sí,Sí,Sí,Sí,Sí,No,Sí,Sí,Sí
+11,Henning y Hasselbring (2024) · Escalabilidad,Sí,Sí,Sí,Sí,No,No,Sí,Sí,Sí
+12,Henning y Hasselbring (2022) · Método de benchmarking,Sí,Sí,Sí,Sí,No,No,Sí,Sí,Sí
+13,Blinowski et al. (2022) · Monolito vs. microservicios,Sí,Sí,Sí,Sí,No,No,Sí,Sí,Sí
+14,Eismann et al. (2020) · Pruebas de rendimiento,Sí,Sí,Sí,Sí,No,No,Sí,Sí,Sí
+15,Fu et al. (2021) · Comparación de colas,Sí,Sí,Sí,Sí,Sí,Sí,Sí,Sí,Sí
+16,Guo et al. (2021) · Contención en hotspots,Sí,Sí,Sí,Sí,No,Sí,Sí,Sí,Sí
+17,Camilli et al. (2022) · Modelos de rendimiento,Sí,Sí,Sí,Sí,No,No,Sí,Sí,Sí
+18,Kamiński et al. (2025) · RabbitMQ vs. Kafka,Sí,Sí,Sí,Sí,Sí,No,Sí,Sí,No
+19,Bação y Guerreiro (2026) · Consistencia en EDA,Sí,Sí,Sí,Sí,No,Sí,No,No,Sí
+20,Ramadan et al. (2026) · Kafka vs. RabbitMQ,Sí,Sí,Sí,Sí,Sí,No,Sí,No,Sí
