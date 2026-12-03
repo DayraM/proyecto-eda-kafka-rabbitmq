@@ -106,16 +106,15 @@ CREATE TABLE cobranza.evento_procesado (
 );
 
 -- ---------------------------------------------------------------------
--- CATÁLOGO DE TEXTILES FASHION (precios al contado y a cuotas, USD)
--- Existencias iniciales: 1000 por producto en C1 y C2.
--- En C3 todos compran COB-02, que inicia con 100 unidades:
---   UPDATE inventario.producto SET stock_inicial=100, stock_actual=100 WHERE producto_id='COB-02';
+-- CATÁLOGO DE TEXTILES FASHION (precios al contado y a cuotas, USD;
+-- existencias aproximadas de la empresa)
+-- Antes de cada corrida se ejecuta corrida_c1_c2.sql o corrida_c3.sql.
 -- ---------------------------------------------------------------------
 INSERT INTO inventario.producto (producto_id, nombre, medida, precio_contado, precio_cuotas, num_cuotas, stock_inicial, stock_actual) VALUES
-('SAB-01','Sábana',   '1½ plazas', 20.00, 30.00, 2, 1000, 1000),
-('SAB-02','Sábana',   '2 plazas',  25.00, 35.00, 2, 1000, 1000),
-('SAB-03','Sábana',   '3 plazas',  30.00, 42.00, 2, 1000, 1000),
-('COB-01','Cobertor', '1½ plazas', 60.00, 80.00, 3, 1000, 1000),
-('COB-02','Cobertor', '2 plazas',  60.00, 85.00, 3, 1000, 1000),
-('COB-03','Cobertor', '2½ plazas', 70.00, 90.00, 3, 1000, 1000),
-('COB-04','Cobertor', '3 plazas',  75.00, 95.00, 3, 1000, 1000);
+('SAB-01','Sábana',   '1½ plazas', 20.00, 30.00, 2,  80,  80),
+('SAB-02','Sábana',   '2 plazas',  25.00, 35.00, 2, 100, 100),
+('SAB-03','Sábana',   '3 plazas',  30.00, 42.00, 2,  60,  60),
+('COB-01','Cobertor', '1½ plazas', 60.00, 80.00, 3,  50,  50),
+('COB-02','Cobertor', '2 plazas',  60.00, 85.00, 3, 100, 100),
+('COB-03','Cobertor', '2½ plazas', 70.00, 90.00, 3,  60,  60),
+('COB-04','Cobertor', '3 plazas',  75.00, 95.00, 3,  70,  70);

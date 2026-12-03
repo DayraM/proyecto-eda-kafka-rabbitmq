@@ -34,7 +34,11 @@ Un **esquema por microservicio** y ninguna consulta cruzada entre esquemas. Las 
 | COB-03 | Cobertor | 2½ plazas | 70 | 90 | 3 |
 | COB-04 | Cobertor | 3 plazas | 75 | 95 | 3 |
 
-El precio que se cobra depende de la modalidad del pedido. Existencias iniciales: 1000 por producto en C1 y C2; en C3 todos compran `COB-02`, que inicia con 100 unidades.
+El precio que se cobra depende de la modalidad del pedido. Existencias aproximadas de la empresa: entre 50 y 100 unidades por producto (ver `infra/init.sql`).
+
+Antes de cada corrida se prepara la base:
+- **C1 y C2** (`infra/corrida_c1_c2.sql`): 150 000 unidades por producto (corrida de 5 min con 60 usuarios ≈ 108 000 unidades en total), para que no se agote durante la carga; así la diferencia medida es del broker.
+- **C3** (`infra/corrida_c3.sql`): `COB-02` con sus 100 unidades reales; al agotarse, el sistema debe rechazar sin vender de más.
 
 ## Verificación
 
