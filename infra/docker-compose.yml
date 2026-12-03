@@ -1,0 +1,15 @@
+# Base de datos del prototipo Textiles Fashion (PostgreSQL 17 en Docker)
+# Se levanta con:   docker compose up -d     (dentro de la carpeta infra)
+# Se apaga con:     docker compose down      (al volver a levantarla, se recrea limpia con init.sql)
+services:
+  postgres:
+    image: postgres:17
+    container_name: tf-postgres
+    environment:
+      POSTGRES_DB: textiles
+      POSTGRES_USER: tf
+      POSTGRES_PASSWORD: tf_local
+    ports:
+      - "5433:5432"   # 5433 en la computadora, para no chocar con un PostgreSQL instalado localmente
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
