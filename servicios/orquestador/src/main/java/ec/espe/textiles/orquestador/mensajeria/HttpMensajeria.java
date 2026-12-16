@@ -19,7 +19,7 @@ import java.util.concurrent.Executors;
 // Cada orden se envía en segundo plano (como haría un broker) y la respuesta se
 // entrega a la Saga cuando llega. Se usa para verificar el prototipo antes de los brokers.
 @Component
-@ConditionalOnProperty(name = "saga.broker", havingValue = "http", matchIfMissing = true)
+@ConditionalOnProperty(name = "broker", havingValue = "http", matchIfMissing = true)
 public class HttpMensajeria implements Mensajeria {
 
     private static final Logger log = LoggerFactory.getLogger(HttpMensajeria.class);

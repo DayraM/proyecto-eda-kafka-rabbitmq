@@ -3,18 +3,28 @@
 ## Componentes
 Orquestador Saga · Pedidos · Inventario · Cobranza · Interfaz web · Broker (Kafka o RabbitMQ) · PostgreSQL.
 
-## Contrato de eventos (acordar el día 1)
-| Evento / comando | Emisor | Receptor | Campos |
-| --- | --- | --- | --- |
-| ReservarInventario | Orquestador | Inventario | eventId, transactionId, productoId, cantidad, ts |
-| InventarioReservado / InventarioRechazado | Inventario | Orquestador | eventId, transactionId, ts |
-| ProcesarPago | Orquestador | Cobranza | eventId, transactionId, monto, modalidad (contado/cuotas), ts |
-| PagoAprobado / PagoRechazado | Cobranza | Orquestador | eventId, transactionId, ts |
-| LiberarInventario (compensación) | Orquestador | Inventario | eventId, transactionId, ts |
+## Contrato de mensajes (implementado en la fase 3)
+Los nombres son los mismos en los dos brokers: en Kafka son **temas** (3 particiones, clave = `transactionId`)
+y en RabbitMQ son **colas durables** (intercambio por defecto). Cada mensaje viaja como texto JSON.
 
-## Interfaz común de mensajería
-`MensajeriaPort` con `publicar(destino, evento)` y `escuchar(destino, handler)`; implementaciones
-`KafkaAdapter` (perfil `kafka`) y `RabbitAdapter` (perfil `rabbit`).
+| Canal | Emisor → Receptor | Campos |
+| --- | --- | --- |
+| `pedido.creado` | Pedidos → Orquestador | transactionId, pedidoId, productoId, cantidad, monto, modalidad, numCuotas, inicioMs |
+| `inventario.reservar` | Orquestador → Inventario | transactionId, productoId, cantidad |
+| `inventario.liberar` (compensación) | Orquestador → Inventario | transactionId |
+| `inventario.respuesta` | Inventario → Orquestador | transactionId, resultado (RESERVADO, RECHAZADO o LIBERADO) |
+| `cobranza.cobrar` | Orquestador → Cobranza | transactionId, monto, modalidad, numCuotas |
+| `cobranza.respuesta` | Cobranza → Orquestador | transactionId, estado (APROBADO o RECHAZADO) |
+| `pedido.estado` | Orquestador → Pedidos | transactionId, estado final |
+
+La idempotencia se basa en el `transactionId`: es único en reservas y pagos, y la Saga solo avanza si la
+compra está en el estado y paso esperados; un mensaje repetido no produce una segunda reserva ni un segundo cobro.
+
+## Cómo se elige el broker
+Propiedad `broker` en los cuatro servicios: `http` (verificación), `kafka` o `rabbitmq`.
+Se pasa al arrancar (`--broker=kafka`); los cuatro deben usar el mismo. Cada servicio tiene una clase
+por broker (por ejemplo `KafkaMensajeria` y `RabbitMensajeria` en el orquestador) y todas llaman a la misma
+lógica de negocio. Consumidores por servicio: `mensajeria.consumidores=3` en ambos brokers.
 
 ## Decisiones técnicas
 | Decisión | Alternativas | Elegida | Por qué | Fuente |

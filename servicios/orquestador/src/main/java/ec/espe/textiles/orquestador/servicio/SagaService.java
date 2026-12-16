@@ -24,7 +24,7 @@ public class SagaService {
     private final String corrida;
 
     public SagaService(TransaccionRepository transacciones, Mensajeria mensajeria,
-                       @Value("${saga.broker:http}") String broker,
+                       @Value("${broker:http}") String broker,
                        @Value("${saga.corrida:}") String corrida) {
         this.transacciones = transacciones;
         this.mensajeria = mensajeria;

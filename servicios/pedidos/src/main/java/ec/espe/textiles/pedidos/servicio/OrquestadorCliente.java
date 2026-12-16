@@ -1,49 +1,13 @@
 package ec.espe.textiles.pedidos.servicio;
 
 import ec.espe.textiles.pedidos.modelo.Pedido;
-import ec.espe.textiles.pedidos.repositorio.PedidoRepository;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-import org.springframework.beans.factory.annotation.Value;
-import org.springframework.http.MediaType;
-import org.springframework.stereotype.Component;
-import org.springframework.web.client.RestClient;
-import java.util.Map;
-import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
 
 // Avisa al orquestador que hay una compra nueva para que inicie la Saga.
-// El aviso va en segundo plano: el comprador recibe su respuesta enseguida
-// ("pedido recibido") y la compra sigue sola. Si el orquestador no responde,
-// el pedido se cierra como FALLIDO para que ninguna compra quede a medias.
-// En la Fase 3 este aviso viajará por Kafka o RabbitMQ.
-@Component
-public class OrquestadorCliente {
+// Tiene tres versiones, una por broker: OrquestadorClienteHttp (http),
+// mensajeria.KafkaPedidos (kafka) y mensajeria.RabbitPedidos (rabbitmq).
+// El comprador recibe su respuesta enseguida ("pedido recibido") y la compra sigue sola;
+// si el aviso no se puede enviar, el pedido se cierra como FALLIDO.
+public interface OrquestadorCliente {
 
-    private static final Logger log = LoggerFactory.getLogger(OrquestadorCliente.class);
-
-    private final RestClient orquestador;
-    private final PedidoRepository pedidos;
-    private final ExecutorService enviar = Executors.newVirtualThreadPerTaskExecutor();
-
-    public OrquestadorCliente(@Value("${orquestador.url}") String url, PedidoRepository pedidos) {
-        this.orquestador = RestClient.create(url);
-        this.pedidos = pedidos;
-    }
-
-    public void iniciarSaga(Pedido p, long inicioMs) {
-        enviar.submit(() -> {
-            try {
-                orquestador.post().uri("/sagas").contentType(MediaType.APPLICATION_JSON)
-                        .body(Map.of("transactionId", p.getTransactionId(), "pedidoId", p.getPedidoId(),
-                                "productoId", p.getProductoId(), "cantidad", p.getCantidad(),
-                                "monto", p.getMontoTotal(), "modalidad", p.getModalidad(),
-                                "numCuotas", p.getNumCuotas(), "inicioMs", inicioMs))
-                        .retrieve().toBodilessEntity();
-            } catch (Exception e) {
-                log.warn("El orquestador no respondió; el pedido {} queda FALLIDO: {}", p.getTransactionId(), e.getMessage());
-                pedidos.cerrar(p.getTransactionId(), "FALLIDO");
-            }
-        });
-    }
+    void iniciarSaga(Pedido pedido, long inicioMs);
 }
