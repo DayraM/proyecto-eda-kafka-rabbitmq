@@ -1,6 +1,14 @@
-# Base de datos del prototipo Textiles Fashion (PostgreSQL 17 en Docker)
-# Se levanta con:   docker compose up -d     (dentro de la carpeta infra)
-# Se apaga con:     docker compose down      (al volver a levantarla, se recrea limpia con init.sql)
+# Infraestructura del prototipo Textiles Fashion
+#   - PostgreSQL 17: siempre se enciende
+#   - Kafka y RabbitMQ: cada uno en su propio perfil, para que en cada corrida
+#     funcione SOLO el broker que se está midiendo (mismos recursos para ambos)
+#
+# Encender solo la base:          docker compose up -d
+# Encender la base + Kafka:       docker compose --profile kafka up -d
+# Encender la base + RabbitMQ:    docker compose --profile rabbitmq up -d
+# Apagar un broker:               docker compose stop kafka      (o rabbitmq)
+# Apagar todo:                    docker compose --profile kafka --profile rabbitmq down
+#   (al volver a levantar la base, se recrea limpia con init.sql)
 services:
   postgres:
     image: postgres:17
@@ -13,3 +21,35 @@ services:
       - "5433:5432"   # 5433 en la computadora, para no chocar con un PostgreSQL instalado localmente
     volumes:
       - ./init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+
+  # Apache Kafka en modo KRaft (un solo nodo, sin ZooKeeper)
+  kafka:
+    image: apache/kafka:4.0.0
+    container_name: tf-kafka
+    profiles: ["kafka"]
+    ports:
+      - "9092:9092"   # por aquí se conectan los servicios
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@localhost:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+
+  # RabbitMQ con su panel web de administración
+  rabbitmq:
+    image: rabbitmq:4.1-management
+    container_name: tf-rabbitmq
+    profiles: ["rabbitmq"]
+    ports:
+      - "5672:5672"     # por aquí se conectan los servicios
+      - "15672:15672"   # panel web: http://localhost:15672
+    environment:
+      RABBITMQ_DEFAULT_USER: textilesfashion
+      RABBITMQ_DEFAULT_PASS: tf_local
