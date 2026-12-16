@@ -10,7 +10,6 @@ import java.util.Set;
 import java.util.UUID;
 
 // Reglas de Pedidos (PR1 registrar una compra).
-// Más adelante, al registrar el pedido se avisará al orquestador para iniciar la Saga.
 @Service
 public class PedidoService {
 
@@ -18,14 +17,17 @@ public class PedidoService {
 
     private final PedidoRepository pedidos;
     private final Catalogo catalogo;
+    private final OrquestadorCliente orquestador;
 
-    public PedidoService(PedidoRepository pedidos, Catalogo catalogo) {
+    public PedidoService(PedidoRepository pedidos, Catalogo catalogo, OrquestadorCliente orquestador) {
         this.pedidos = pedidos;
         this.catalogo = catalogo;
+        this.orquestador = orquestador;
     }
 
-    // Registra la compra en estado PENDIENTE con su monto calculado
+    // Registra la compra en estado PENDIENTE con su monto calculado y avisa al orquestador
     public Pedido registrar(String clienteNombre, String productoId, int cantidad, String modalidad) {
+        long inicioMs = System.currentTimeMillis();   // desde aquí se mide la latencia de la compra
         ProductoCatalogo p = catalogo.buscar(productoId)
                 .orElseThrow(() -> new IllegalArgumentException("el producto " + productoId + " no existe"));
 
@@ -36,7 +38,9 @@ public class PedidoService {
         BigDecimal monto = precio.multiply(BigDecimal.valueOf(cantidad));
         int numCuotas = contado ? 1 : p.numCuotas();
 
-        return pedidos.save(new Pedido(clienteNombre, productoId, cantidad, monto, modalidad, numCuotas));
+        Pedido pedido = pedidos.save(new Pedido(clienteNombre, productoId, cantidad, monto, modalidad, numCuotas));
+        orquestador.iniciarSaga(pedido, inicioMs);
+        return pedido;
     }
 
     // Cierra el pedido con el estado final que decide la Saga.

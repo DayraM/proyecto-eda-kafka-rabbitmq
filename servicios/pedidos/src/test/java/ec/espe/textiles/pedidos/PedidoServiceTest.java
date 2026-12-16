@@ -3,6 +3,7 @@ package ec.espe.textiles.pedidos;
 import ec.espe.textiles.pedidos.dto.ProductoCatalogo;
 import ec.espe.textiles.pedidos.modelo.Pedido;
 import ec.espe.textiles.pedidos.servicio.Catalogo;
+import ec.espe.textiles.pedidos.servicio.OrquestadorCliente;
 import ec.espe.textiles.pedidos.servicio.PedidoService;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
@@ -29,6 +30,7 @@ class PedidoServiceTest {
     @Autowired PedidoService servicio;
     @Autowired JdbcTemplate jdbc;
     @MockitoBean Catalogo catalogo;
+    @MockitoBean OrquestadorCliente orquestador;   // las pruebas de Pedidos no inician la Saga
 
     private final List<UUID> compras = new CopyOnWriteArrayList<>();
 

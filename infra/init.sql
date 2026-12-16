@@ -37,9 +37,15 @@ CREATE TABLE saga.transaccion (
     paso_actual     VARCHAR(30) NOT NULL DEFAULT 'RESERVAR_INVENTARIO',
     inicio_ms       BIGINT NOT NULL,          -- hora de inicio en milisegundos (medición)
     fin_ms          BIGINT,                   -- hora de fin; vacía mientras está en curso
-    broker          VARCHAR(10) NOT NULL CHECK (broker IN ('kafka','rabbitmq')),
+    broker          VARCHAR(10) NOT NULL CHECK (broker IN ('kafka','rabbitmq','http')),  -- http: solo verificación del prototipo
     corrida         VARCHAR(4),               -- R01 ... R18
-    tipo_error      VARCHAR(40)               -- solo si termina FALLIDO
+    tipo_error      VARCHAR(40),              -- solo si termina FALLIDO
+    -- datos de la compra que el orquestador necesita entre un paso y otro (T23)
+    producto_id     VARCHAR(10),
+    cantidad        INT,
+    monto           NUMERIC(10,2),
+    modalidad       VARCHAR(10),
+    num_cuotas      INT
 );
 CREATE TABLE saga.evento_procesado (
     event_id     UUID PRIMARY KEY,            -- idempotencia: un mensaje repetido no se procesa dos veces
